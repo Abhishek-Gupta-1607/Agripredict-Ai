@@ -118,12 +118,17 @@ def test_hybrid_advisory_end_to_end_and_insufficient_evidence():
     assert out["yield_prediction"] is not None
     assert out["shap_explanation"] is not None
 
-    # Q&A with empty retrieval must explicitly say sufficient info unavailable
-    qa_empty = service.answer_farmer_question(
-        "zxqvblorp quantum spaceship propulsion", top_k=2
-    )
-    assert qa_empty["evidence_status"] == "INSUFFICIENT_EVIDENCE"
-    assert "unavailable" in qa_empty["answer"].lower()
+    # Q&A with off-topic or gibberish queries must explicitly refuse rather than return random pages
+    for off_topic in [
+        "zxqvblorp quantum spaceship propulsion",
+        "can you reverse a linked list for me",
+        "what is the capital of France",
+    ]:
+        qa_empty = service.answer_farmer_question(
+            off_topic, crop="Wheat", season="Rabi", top_k=2
+        )
+        assert qa_empty["evidence_status"] == "INSUFFICIENT_EVIDENCE"
+        assert "unavailable" in qa_empty["answer"].lower()
 
     qa_wheat = service.answer_farmer_question(
         "How should urea be applied in wheat at first and second irrigation?",

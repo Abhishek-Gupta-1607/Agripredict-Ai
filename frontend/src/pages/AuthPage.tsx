@@ -28,7 +28,15 @@ export const AuthPage: React.FC = () => {
       }
       navigate('/dashboard');
     } catch (err: any) {
-      setError(err?.response?.data?.detail || 'Authentication failed. Please verify your inputs.');
+      const status = err?.response?.status;
+      const detail = err?.response?.data?.detail;
+      if (detail) {
+        setError(typeof detail === 'string' ? detail : JSON.stringify(detail));
+      } else if (!err?.response || status >= 500) {
+        setError('Cannot reach backend API on port 8000. Please start the FastAPI server (uvicorn) first.');
+      } else {
+        setError('Authentication failed. Please verify your inputs.');
+      }
     } finally {
       setSubmitting(false);
     }

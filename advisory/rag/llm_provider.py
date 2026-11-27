@@ -153,7 +153,8 @@ class GroundedDeterministicProvider(BaseLLMProvider):
         for c in retrieved_chunks[:3]:
             src = f"{c.get('document_title', 'Document')} ({c.get('source_institution', 'PAU')}, Page {c.get('page_number', '?')})"
             sources.append(src)
-            excerpts.append(f"[{src}]\n{c.get('text', '').strip()}")
+            clean_txt = " ".join(c.get("text", "").split())
+            excerpts.append(f"[{src}]\n{clean_txt}")
 
         return {
             "answer": (

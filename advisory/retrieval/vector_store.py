@@ -183,25 +183,52 @@ class FaissVectorStore:
         fetch_k = min(max(top_k * 8, 40), len(self.chunks))
         scores, indices = self.index.search(q_vec, fetch_k)
 
-        q_terms = {w.lower() for w in query.split() if len(w) >= 3}
+        generic_words = {
+            "can", "you", "for", "the", "and", "with", "what", "when", "where",
+            "which", "how", "why", "who", "are", "was", "were", "have", "has",
+            "had", "will", "would", "could", "should", "this", "that", "from",
+            "into", "about", "please", "tell", "give", "show", "make", "help",
+            "list", "explain", "need", "want", "know", "best", "good",
+        }
+        q_tokens = [
+            w.lower().strip("?.,!:;\"'()")
+            for w in query.split()
+            if len(w.strip("?.,!:;\"'()")) >= 3
+        ]
+        meaningful_tokens = {w for w in q_tokens if w not in generic_words}
+
+        # Check TF-IDF OOV ratio when using TfidfSVDEmbedder so off-topic queries
+        # like "reverse a linked list" (only "list" in corpus) don't false-match.
+        if hasattr(self.embedder, "vectorizer") and meaningful_tokens:
+            vocab = self.embedder.vectorizer.vocabulary_
+            in_vocab_count = sum(1 for tok in meaningful_tokens if tok in vocab)
+            if in_vocab_count == 0:
+                return []
+            if len(meaningful_tokens) >= 2 and (in_vocab_count / len(meaningful_tokens)) < 0.45:
+                return []
+
         candidates: List[Dict[str, Any]] = []
         for raw_score, idx in zip(scores[0], indices[0]):
             if idx < 0 or idx >= len(self.chunks):
                 continue
+            if float(raw_score) < min_score:
+                continue
+
             chunk = dict(self.chunks[idx])
             score = float(raw_score)
+            text_lower = chunk.get("text", "").lower()
+            term_hits = sum(1 for t in meaningful_tokens if t in text_lower)
 
-            # Metadata & lexical precision boost for domain relevance
+            # Require at least one meaningful query token in the chunk when query has meaningful words
+            if meaningful_tokens and term_hits == 0:
+                continue
+
+            # Apply crop/season metadata & lexical boosts ONLY after passing relevance threshold
             if crop and chunk.get("crop", "").lower() == crop.strip().lower():
                 score += 0.15
             if season and chunk.get("season", "").lower() == season.strip().lower():
                 score += 0.05
-            text_lower = chunk.get("text", "").lower()
-            term_hits = sum(1 for t in q_terms if t in text_lower)
-            score += min(0.15, 0.03 * term_hits)
-
-            if float(raw_score) < min_score and term_hits == 0:
-                continue
+            score += min(0.15, 0.04 * term_hits)
 
             chunk["similarity_score"] = round(float(raw_score), 4)
             chunk["rank_score"] = round(score, 4)
