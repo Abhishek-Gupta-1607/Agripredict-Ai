@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background:#ffffff;">
+  <rect width="900" height="460" fill="#ffffff"/>
+  <text x="450.0" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">Punjab Weather Climatology (Ludhiana &amp; Amritsar, 1997-2020)</text>
+  <text x="450.0" y="52" text-anchor="middle" font-size="12" fill="#64748b">Bars: Mean Monthly Rainfall (mm) | Lines: Mean/Max/Min Temperature (°C) — Note Monsoon peak Jul-Aug (Kharif) vs Cool Nov-Mar (Rabi)</text>
+  <line x1="75" y1="400.0" x2="815" y2="400.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="65" y="404.0" text-anchor="end" font-size="11" fill="#dc2626">0°C</text>
+  <line x1="75" y1="326.7" x2="815" y2="326.7" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="65" y="330.7" text-anchor="end" font-size="11" fill="#dc2626">10°C</text>
+  <line x1="75" y1="253.3" x2="815" y2="253.3" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="65" y="257.3" text-anchor="end" font-size="11" fill="#dc2626">20°C</text>
+  <line x1="75" y1="180.0" x2="815" y2="180.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="65" y="184.0" text-anchor="end" font-size="11" fill="#dc2626">30°C</text>
+  <line x1="75" y1="106.7" x2="815" y2="106.7" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="65" y="110.7" text-anchor="end" font-size="11" fill="#dc2626">40°C</text>
+  <text x="825" y="404.0" text-anchor="start" font-size="11" fill="#0284c7">0 mm</text>
+  <text x="825" y="321.5" text-anchor="start" font-size="11" fill="#0284c7">50 mm</text>
+  <text x="825" y="239.0" text-anchor="start" font-size="11" fill="#0284c7">100 mm</text>
+  <text x="825" y="156.5" text-anchor="start" font-size="11" fill="#0284c7">150 mm</text>
+  <text x="825" y="74.0" text-anchor="start" font-size="11" fill="#0284c7">200 mm</text>
+  <rect x="89.8" y="360.3" width="32" height="39.7" rx="2" fill="#38bdf8" fill-opacity="0.55"/>
+  <text x="105.8" y="420" text-anchor="middle" font-size="11.5" fill="#1e293b">Jan</text>
+  <rect x="151.5" y="351.8" width="32" height="48.2" rx="2" fill="#38bdf8" fill-opacity="0.55"/>
+  <text x="167.5" y="420" text-anchor="middle" font-size="11.5" fill="#1e293b">Feb</text>
+  <rect x="213.2" y="353.0" width="32" height="47.0" rx="2" fill="#38bdf8" fill-opacity="0.55"/>
+  <text x="229.2" y="420" text-anchor="middle" font-size="11.5" fill="#1e293b">Mar</text>
+  <rect x="274.8" y="369.0" width="32" height="31.0" rx="2" fill="#38bdf8" fill-opacity="0.55"/>
+  <text x="290.8" y="420" text-anchor="middle" font-size="11.5" fill="#1e293b">Apr</text>
+  <rect x="336.5" y="367.5" width="32" height="32.5" rx="2" fill="#38bdf8" fill-opacity="0.55"/>
+  <text x="352.5" y="420" text-anchor="middle" font-size="11.5" fill="#1e293b">May</text>
+  <rect x="398.2" y="273.9" width="32" height="126.1" rx="2" fill="#38bdf8" fill-opacity="0.55"/>
+  <text x="414.2" y="420" text-anchor="middle" font-size="11.5" fill="#1e293b">Jun</text>
+  <rect x="459.8" y="130.0" width="32" height="270.0" rx="2" fill="#38bdf8" fill-opacity="0.55"/>
+  <text x="475.8" y="420" text-anchor="middle" font-size="11.5" fill="#1e293b">Jul</text>
+  <rect x="521.5" y="149.3" width="32" height="250.7" rx="2" fill="#38bdf8" fill-opacity="0.55"/>
+  <text x="537.5" y="420" text-anchor="middle" font-size="11.5" fill="#1e293b">Aug</text>
+  <rect x="583.2" y="255.6" width="32" height="144.4" rx="2" fill="#38bdf8" fill-opacity="0.55"/>
+  <text x="599.2" y="420" text-anchor="middle" font-size="11.5" fill="#1e293b">Sep</text>
+  <rect x="644.8" y="384.5" width="32" height="15.5" rx="2" fill="#38bdf8" fill-opacity="0.55"/>
+  <text x="660.8" y="420" text-anchor="middle" font-size="11.5" fill="#1e293b">Oct</text>
+  <rect x="706.5" y="388.7" width="32" height="11.3" rx="2" fill="#38bdf8" fill-opacity="0.55"/>
+  <text x="722.5" y="420" text-anchor="middle" font-size="11.5" fill="#1e293b">Nov</text>
+  <rect x="768.2" y="384.5" width="32" height="15.5" rx="2" fill="#38bdf8" fill-opacity="0.55"/>
+  <text x="784.2" y="420" text-anchor="middle" font-size="11.5" fill="#1e293b">Dec</text>
+  <polyline fill="none" stroke="#ef4444" stroke-width="2" stroke-dasharray="4,3" points="105.8,247.1 167.5,220.8 229.2,174.9 290.8,125.2 352.5,89.7 414.2,87.6 475.8,112.9 537.5,129.3 599.2,137.0 660.8,155.0 722.5,194.4 784.2,230.9"/>
+  <polyline fill="none" stroke="#dc2626" stroke-width="2.5" points="105.8,308.3 167.5,283.5 229.2,239.0 290.8,188.3 352.5,146.8 414.2,134.7 475.8,150.3 537.5,166.0 599.2,182.0 660.8,212.7 722.5,255.9 784.2,293.2"/>
+  <polyline fill="none" stroke="#f97316" stroke-width="2" stroke-dasharray="4,3" points="105.8,351.1 167.5,331.2 229.2,292.8 290.8,247.3 352.5,205.9 414.2,184.5 475.8,187.8 537.5,201.5 599.2,223.3 660.8,259.9 722.5,299.9 784.2,336.1"/>
+</svg>

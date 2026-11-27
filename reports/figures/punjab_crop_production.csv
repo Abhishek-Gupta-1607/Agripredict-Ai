@@ -1,0 +1,400 @@
+District,Crop,Season,Records,Mean_Yield
+AMRITSAR,Arhar/Tur,Kharif,23,0.9335
+AMRITSAR,Bajra,Kharif,3,1.0
+AMRITSAR,Cotton(lint),Kharif,8,1.7188
+AMRITSAR,Cotton(lint),Whole Year,1,0.4
+AMRITSAR,Gram,Rabi,10,0.8841
+AMRITSAR,Maize,Kharif,21,3.3212
+AMRITSAR,Masoor,Rabi,17,0.7301
+AMRITSAR,Moong(Green Gram),Kharif,17,0.7847
+AMRITSAR,Moong(Green Gram),Rabi,3,0.8378
+AMRITSAR,Moong(Green Gram),Whole Year,1,0.631
+AMRITSAR,Other Rabi pulses,Rabi,1,1.0
+AMRITSAR,Peas & beans (Pulses),Rabi,12,0.9509
+AMRITSAR,Rapeseed &Mustard,Rabi,22,1.2663
+AMRITSAR,Rice,Kharif,23,2.9657
+AMRITSAR,Sesamum,Kharif,23,0.3181
+AMRITSAR,Sugarcane,Whole Year,19,66.0595
+AMRITSAR,Sunflower,Rabi,1,2.0
+AMRITSAR,Urad,Kharif,21,0.5914
+AMRITSAR,Wheat,Rabi,23,4.4512
+BARNALA,Arhar/Tur,Kharif,11,0.9909
+BARNALA,Barley,Rabi,12,3.3625
+BARNALA,Cotton(lint),Kharif,13,4.0652
+BARNALA,Gram,Rabi,8,1.025
+BARNALA,Guar seed,Kharif,5,1.18
+BARNALA,Maize,Kharif,1,3.0
+BARNALA,Moong(Green Gram),Kharif,13,0.9853
+BARNALA,Moong(Green Gram),Rabi,3,0.6974
+BARNALA,Rapeseed &Mustard,Rabi,9,1.3148
+BARNALA,Rice,Kharif,13,4.681
+BARNALA,Sugarcane,Whole Year,7,87.5714
+BARNALA,Wheat,Rabi,13,5.0707
+BATHINDA,Arhar/Tur,Kharif,3,1.0
+BATHINDA,Bajra,Kharif,14,0.9643
+BATHINDA,Barley,Rabi,23,3.2147
+BATHINDA,Cotton(lint),Kharif,22,3.6237
+BATHINDA,Cotton(lint),Whole Year,1,1.4372
+BATHINDA,Gram,Rabi,23,1.0328
+BATHINDA,Groundnut,Kharif,13,0.8993
+BATHINDA,Guar seed,Kharif,13,0.7427
+BATHINDA,Guar seed,Whole Year,5,0.7871
+BATHINDA,Maize,Kharif,4,3.0
+BATHINDA,Moong(Green Gram),Kharif,22,0.6799
+BATHINDA,Moong(Green Gram),Rabi,3,0.7333
+BATHINDA,Moong(Green Gram),Whole Year,1,0.625
+BATHINDA,Moth,Kharif,6,1.0
+BATHINDA,Rapeseed &Mustard,Rabi,22,1.3268
+BATHINDA,Rice,Kharif,23,4.1522
+BATHINDA,Sesamum,Kharif,6,0.3917
+BATHINDA,Sugarcane,Whole Year,3,60.0
+BATHINDA,Wheat,Rabi,23,4.5409
+FARIDKOT,Arhar/Tur,Kharif,9,1.0
+FARIDKOT,Bajra,Kharif,1,1.0
+FARIDKOT,Barley,Rabi,7,3.2857
+FARIDKOT,Cotton(lint),Kharif,22,3.1628
+FARIDKOT,Cotton(lint),Whole Year,1,0.7292
+FARIDKOT,Gram,Rabi,12,0.9306
+FARIDKOT,Groundnut,Kharif,8,0.75
+FARIDKOT,Guar seed,Kharif,11,1.3149
+FARIDKOT,Guar seed,Whole Year,5,0.7716
+FARIDKOT,Moong(Green Gram),Kharif,19,0.7574
+FARIDKOT,Moong(Green Gram),Rabi,3,0.7333
+FARIDKOT,Moong(Green Gram),Whole Year,1,0.4651
+FARIDKOT,Rapeseed &Mustard,Rabi,13,1.2885
+FARIDKOT,Rice,Kharif,23,3.9032
+FARIDKOT,Sesamum,Kharif,6,0.2389
+FARIDKOT,Sugarcane,Whole Year,9,64.9074
+FARIDKOT,Wheat,Rabi,23,4.6602
+FATEHGARH SAHIB,Arhar/Tur,Kharif,12,1.0069
+FATEHGARH SAHIB,Bajra,Kharif,2,1.0
+FATEHGARH SAHIB,Barley,Rabi,12,3.1278
+FATEHGARH SAHIB,Gram,Rabi,3,1.0
+FATEHGARH SAHIB,Maize,Kharif,18,3.3519
+FATEHGARH SAHIB,Masoor,Rabi,6,1.0
+FATEHGARH SAHIB,Moong(Green Gram),Rabi,3,0.8778
+FATEHGARH SAHIB,Other Rabi pulses,Rabi,1,1.0
+FATEHGARH SAHIB,Rapeseed &Mustard,Rabi,18,1.3519
+FATEHGARH SAHIB,Rice,Kharif,23,4.1962
+FATEHGARH SAHIB,Sugarcane,Whole Year,19,72.4912
+FATEHGARH SAHIB,Sunflower,Rabi,5,1.9517
+FATEHGARH SAHIB,Wheat,Rabi,23,4.7739
+FAZILKA,Arhar/Tur,Kharif,2,1.1875
+FAZILKA,Bajra,Kharif,3,0.8333
+FAZILKA,Barley,Rabi,8,3.8419
+FAZILKA,Cotton(lint),Kharif,8,3.4017
+FAZILKA,Gram,Rabi,8,1.2666
+FAZILKA,Groundnut,Kharif,1,2.0
+FAZILKA,Guar seed,Kharif,8,0.815
+FAZILKA,Maize,Kharif,3,3.5556
+FAZILKA,Moong(Green Gram),Kharif,7,0.8824
+FAZILKA,Moong(Green Gram),Rabi,3,0.7111
+FAZILKA,Rapeseed &Mustard,Rabi,8,1.525
+FAZILKA,Rice,Kharif,8,3.3338
+FAZILKA,Sesamum,Kharif,2,0.15
+FAZILKA,Sugarcane,Whole Year,7,80.0536
+FAZILKA,Wheat,Rabi,8,4.7811
+FAZILKA,other oilseeds,Rabi,1,2.0
+FIROZEPUR,Arhar/Tur,Kharif,15,0.9333
+FIROZEPUR,Bajra,Kharif,1,1.0
+FIROZEPUR,Barley,Rabi,14,3.4333
+FIROZEPUR,Cotton(lint),Kharif,17,3.1493
+FIROZEPUR,Cotton(lint),Whole Year,1,1.366
+FIROZEPUR,Gram,Rabi,15,1.0562
+FIROZEPUR,Groundnut,Kharif,5,1.0
+FIROZEPUR,Guar seed,Kharif,9,0.8555
+FIROZEPUR,Guar seed,Whole Year,5,0.7481
+FIROZEPUR,Jowar,Kharif,4,1.0
+FIROZEPUR,Maize,Kharif,1,2.8333
+FIROZEPUR,Masoor,Rabi,1,0.7
+FIROZEPUR,Moong(Green Gram),Kharif,22,0.818
+FIROZEPUR,Moong(Green Gram),Rabi,3,0.4889
+FIROZEPUR,Moong(Green Gram),Whole Year,1,0.696
+FIROZEPUR,Moth,Kharif,4,0.75
+FIROZEPUR,Other Rabi pulses,Rabi,1,1.0
+FIROZEPUR,Peas & beans (Pulses),Rabi,8,1.05
+FIROZEPUR,Rapeseed &Mustard,Rabi,19,1.281
+FIROZEPUR,Rice,Kharif,23,3.8368
+FIROZEPUR,Sesamum,Kharif,23,0.4322
+FIROZEPUR,Sugarcane,Whole Year,13,61.8477
+FIROZEPUR,Wheat,Rabi,23,4.597
+GURDASPUR,Arhar/Tur,Kharif,3,1.0
+GURDASPUR,Bajra,Kharif,1,1.0
+GURDASPUR,Gram,Rabi,14,0.8929
+GURDASPUR,Linseed,Rabi,4,1.0
+GURDASPUR,Maize,Kharif,23,2.3344
+GURDASPUR,Masoor,Rabi,22,0.7015
+GURDASPUR,Moong(Green Gram),Kharif,1,1.0
+GURDASPUR,Moong(Green Gram),Rabi,3,0.7778
+GURDASPUR,Moth,Kharif,1,0.0
+GURDASPUR,Other Rabi pulses,Rabi,1,0.8
+GURDASPUR,Peas & beans (Pulses),Rabi,9,0.8056
+GURDASPUR,Rapeseed &Mustard,Rabi,22,1.2094
+GURDASPUR,Rice,Kharif,23,3.1074
+GURDASPUR,Sesamum,Kharif,22,0.2185
+GURDASPUR,Sugarcane,Whole Year,19,67.4642
+GURDASPUR,Urad,Kharif,21,0.5257
+GURDASPUR,Wheat,Rabi,23,4.2328
+HOSHIARPUR,Arhar/Tur,Kharif,14,0.9286
+HOSHIARPUR,Bajra,Kharif,1,1.0
+HOSHIARPUR,Gram,Rabi,19,0.7974
+HOSHIARPUR,Groundnut,Kharif,23,1.3365
+HOSHIARPUR,Linseed,Rabi,1,1.0
+HOSHIARPUR,Maize,Kharif,23,3.2515
+HOSHIARPUR,Masoor,Rabi,23,0.4711
+HOSHIARPUR,Moong(Green Gram),Kharif,3,1.0
+HOSHIARPUR,Moong(Green Gram),Rabi,3,1.0
+HOSHIARPUR,Other Rabi pulses,Rabi,1,0.9444
+HOSHIARPUR,Peas & beans (Pulses),Rabi,13,1.1068
+HOSHIARPUR,Rapeseed &Mustard,Rabi,22,1.0549
+HOSHIARPUR,Rice,Kharif,23,3.3306
+HOSHIARPUR,Sesamum,Kharif,22,0.2844
+HOSHIARPUR,Sugarcane,Whole Year,19,62.2274
+HOSHIARPUR,Sunflower,Rabi,3,1.781
+HOSHIARPUR,Urad,Kharif,19,0.4816
+HOSHIARPUR,Wheat,Rabi,23,3.8281
+HOSHIARPUR,other oilseeds,Rabi,1,1.2
+JALANDHAR,Arhar/Tur,Kharif,23,0.9832
+JALANDHAR,Barley,Rabi,1,4.0
+JALANDHAR,Cotton(lint),Kharif,2,1.5
+JALANDHAR,Gram,Rabi,3,1.0
+JALANDHAR,Groundnut,Kharif,1,1.0
+JALANDHAR,Linseed,Rabi,6,1.0
+JALANDHAR,Maize,Kharif,23,3.5853
+JALANDHAR,Masoor,Rabi,5,1.0
+JALANDHAR,Moong(Green Gram),Kharif,14,0.9167
+JALANDHAR,Moong(Green Gram),Rabi,3,1.0
+JALANDHAR,Moong(Green Gram),Whole Year,1,0.6
+JALANDHAR,Other Rabi pulses,Rabi,1,1.0
+JALANDHAR,Peas & beans (Pulses),Rabi,13,1.0115
+JALANDHAR,Rapeseed &Mustard,Rabi,22,1.2534
+JALANDHAR,Rice,Kharif,23,3.6909
+JALANDHAR,Sesamum,Kharif,23,0.4841
+JALANDHAR,Sugarcane,Whole Year,19,64.0862
+JALANDHAR,Sunflower,Rabi,4,1.5571
+JALANDHAR,Urad,Kharif,6,0.8139
+JALANDHAR,Wheat,Rabi,23,4.5562
+KAPURTHALA,Arhar/Tur,Kharif,4,1.0
+KAPURTHALA,Bajra,Kharif,1,1.0
+KAPURTHALA,Barley,Rabi,1,3.4
+KAPURTHALA,Gram,Rabi,3,1.0
+KAPURTHALA,Maize,Kharif,23,3.9753
+KAPURTHALA,Masoor,Rabi,3,1.0
+KAPURTHALA,Moong(Green Gram),Kharif,6,0.9167
+KAPURTHALA,Moong(Green Gram),Rabi,3,1.3889
+KAPURTHALA,Moong(Green Gram),Whole Year,1,0.5
+KAPURTHALA,Other Rabi pulses,Rabi,1,1.0
+KAPURTHALA,Peas & beans (Pulses),Rabi,8,1.3
+KAPURTHALA,Rapeseed &Mustard,Rabi,21,1.1929
+KAPURTHALA,Rice,Kharif,23,3.7607
+KAPURTHALA,Sesamum,Kharif,13,0.2399
+KAPURTHALA,Sugarcane,Whole Year,19,65.2561
+KAPURTHALA,Sunflower,Rabi,4,1.6731
+KAPURTHALA,Wheat,Rabi,23,4.4113
+LUDHIANA,Arhar/Tur,Kharif,23,1.1696
+LUDHIANA,Bajra,Kharif,1,1.0
+LUDHIANA,Barley,Rabi,23,3.5282
+LUDHIANA,Cotton(lint),Kharif,14,2.8929
+LUDHIANA,Cotton(lint),Whole Year,1,1.6667
+LUDHIANA,Gram,Rabi,6,1.0
+LUDHIANA,Groundnut,Kharif,5,1.0
+LUDHIANA,Maize,Kharif,23,3.8923
+LUDHIANA,Moong(Green Gram),Kharif,22,0.6842
+LUDHIANA,Moong(Green Gram),Rabi,3,0.8202
+LUDHIANA,Moong(Green Gram),Whole Year,1,0.7077
+LUDHIANA,Moth,Kharif,1,1.0
+LUDHIANA,Other Rabi pulses,Rabi,1,1.0
+LUDHIANA,Peas & beans (Pulses),Rabi,15,1.4544
+LUDHIANA,Rapeseed &Mustard,Rabi,22,1.3766
+LUDHIANA,Rice,Kharif,23,4.2589
+LUDHIANA,Sesamum,Kharif,3,0.7
+LUDHIANA,Sugarcane,Whole Year,19,69.6229
+LUDHIANA,Sunflower,Rabi,6,1.9417
+LUDHIANA,Wheat,Rabi,23,4.8315
+MANSA,Arhar/Tur,Kharif,1,1.0
+MANSA,Bajra,Kharif,19,0.8877
+MANSA,Barley,Rabi,23,3.0942
+MANSA,Cotton(lint),Kharif,22,3.3392
+MANSA,Cotton(lint),Whole Year,1,1.6019
+MANSA,Gram,Rabi,22,1.1403
+MANSA,Groundnut,Kharif,10,0.9667
+MANSA,Guar seed,Kharif,13,0.9594
+MANSA,Guar seed,Whole Year,5,0.6566
+MANSA,Maize,Kharif,2,3.0
+MANSA,Masoor,Rabi,1,1.0
+MANSA,Moong(Green Gram),Kharif,21,0.6772
+MANSA,Moong(Green Gram),Rabi,3,0.9153
+MANSA,Moong(Green Gram),Whole Year,1,0.625
+MANSA,Peas & beans (Pulses),Rabi,1,1.0
+MANSA,Rapeseed &Mustard,Rabi,22,1.315
+MANSA,Rice,Kharif,23,3.9043
+MANSA,Sesamum,Kharif,12,0.2889
+MANSA,Sugarcane,Whole Year,6,60.0
+MANSA,Wheat,Rabi,23,4.5474
+MOGA,Arhar/Tur,Kharif,23,0.8428
+MOGA,Bajra,Kharif,2,0.5
+MOGA,Barley,Rabi,15,3.2
+MOGA,Cotton(lint),Kharif,20,3.1913
+MOGA,Cotton(lint),Whole Year,1,1.5
+MOGA,Gram,Rabi,15,1.0033
+MOGA,Guar seed,Kharif,1,1.0
+MOGA,Guar seed,Whole Year,2,0.75
+MOGA,Maize,Kharif,5,3.1
+MOGA,Moong(Green Gram),Kharif,22,0.836
+MOGA,Moong(Green Gram),Rabi,3,0.873
+MOGA,Moong(Green Gram),Whole Year,1,0.625
+MOGA,Peas & beans (Pulses),Rabi,1,1.0
+MOGA,Rapeseed &Mustard,Rabi,21,1.1651
+MOGA,Rice,Kharif,23,4.2982
+MOGA,Sesamum,Kharif,4,0.275
+MOGA,Sugarcane,Whole Year,6,60.8333
+MOGA,Wheat,Rabi,23,4.8822
+MUKTSAR,Arhar/Tur,Kharif,6,0.8952
+MUKTSAR,Bajra,Kharif,3,1.0
+MUKTSAR,Barley,Rabi,23,3.513
+MUKTSAR,Cotton(lint),Kharif,22,3.3301
+MUKTSAR,Cotton(lint),Whole Year,1,0.9565
+MUKTSAR,Gram,Rabi,21,1.1806
+MUKTSAR,Groundnut,Kharif,3,0.7222
+MUKTSAR,Guar seed,Kharif,12,0.8554
+MUKTSAR,Guar seed,Whole Year,5,0.6743
+MUKTSAR,Maize,Kharif,3,2.0556
+MUKTSAR,Moong(Green Gram),Kharif,20,0.932
+MUKTSAR,Moong(Green Gram),Rabi,3,1.0
+MUKTSAR,Moong(Green Gram),Whole Year,1,0.5
+MUKTSAR,Moth,Kharif,1,1.0
+MUKTSAR,Other Rabi pulses,Rabi,1,1.0
+MUKTSAR,Peas & beans (Pulses),Rabi,3,1.0
+MUKTSAR,Rapeseed &Mustard,Rabi,22,1.2712
+MUKTSAR,Rice,Kharif,23,3.7513
+MUKTSAR,Sesamum,Kharif,21,0.3807
+MUKTSAR,Sugarcane,Whole Year,10,62.95
+MUKTSAR,Wheat,Rabi,23,4.6195
+NAWANSHAHR,Arhar/Tur,Kharif,8,1.0
+NAWANSHAHR,Barley,Rabi,1,3.3333
+NAWANSHAHR,Gram,Rabi,1,1.0
+NAWANSHAHR,Guar seed,Kharif,2,1.0
+NAWANSHAHR,Linseed,Rabi,5,0.8
+NAWANSHAHR,Maize,Kharif,22,3.4828
+NAWANSHAHR,Masoor,Rabi,10,0.6167
+NAWANSHAHR,Moong(Green Gram),Kharif,1,1.0
+NAWANSHAHR,Moong(Green Gram),Rabi,2,0.8333
+NAWANSHAHR,Peas & beans (Pulses),Rabi,6,1.2056
+NAWANSHAHR,Rapeseed &Mustard,Rabi,21,1.1637
+NAWANSHAHR,Rice,Kharif,22,3.8294
+NAWANSHAHR,Sesamum,Kharif,7,0.5143
+NAWANSHAHR,Sugarcane,Whole Year,18,60.4591
+NAWANSHAHR,Sunflower,Rabi,4,1.8125
+NAWANSHAHR,Urad,Kharif,1,1.0
+NAWANSHAHR,Wheat,Rabi,22,4.4421
+PATHANKOT,Barley,Rabi,1,3.0
+PATHANKOT,Gram,Rabi,5,1.06
+PATHANKOT,Maize,Kharif,8,2.5594
+PATHANKOT,Masoor,Rabi,2,0.85
+PATHANKOT,Moong(Green Gram),Rabi,2,1.0
+PATHANKOT,Rapeseed &Mustard,Rabi,8,1.1972
+PATHANKOT,Rice,Kharif,8,2.9091
+PATHANKOT,Sesamum,Kharif,8,0.3938
+PATHANKOT,Sugarcane,Whole Year,9,69.9312
+PATHANKOT,Urad,Kharif,7,0.451
+PATHANKOT,Wheat,Rabi,8,3.8662
+PATIALA,Arhar/Tur,Kharif,14,0.9262
+PATIALA,Barley,Rabi,22,3.9485
+PATIALA,Cotton(lint),Kharif,20,2.9667
+PATIALA,Cotton(lint),Whole Year,1,2.0
+PATIALA,Gram,Rabi,11,1.0091
+PATIALA,Guar seed,Whole Year,1,1.0
+PATIALA,Maize,Kharif,23,3.1866
+PATIALA,Masoor,Rabi,11,0.7087
+PATIALA,Moong(Green Gram),Kharif,12,0.7111
+PATIALA,Moong(Green Gram),Rabi,3,1.0
+PATIALA,Moong(Green Gram),Whole Year,1,0.5
+PATIALA,Other Rabi pulses,Rabi,1,1.3333
+PATIALA,Peas & beans (Pulses),Rabi,12,1.2493
+PATIALA,Rapeseed &Mustard,Rabi,20,1.2312
+PATIALA,Rice,Kharif,23,3.8567
+PATIALA,Sugarcane,Whole Year,19,73.7939
+PATIALA,Sunflower,Rabi,6,1.7347
+PATIALA,Urad,Kharif,9,0.6172
+PATIALA,Wheat,Rabi,23,4.7139
+RUPNAGAR,Arhar/Tur,Kharif,18,0.8695
+RUPNAGAR,Bajra,Kharif,4,0.875
+RUPNAGAR,Barley,Rabi,6,3.5
+RUPNAGAR,Gram,Rabi,17,0.9289
+RUPNAGAR,Groundnut,Kharif,2,1.0
+RUPNAGAR,Linseed,Rabi,1,1.0
+RUPNAGAR,Maize,Kharif,23,2.9574
+RUPNAGAR,Masoor,Rabi,14,0.5936
+RUPNAGAR,Moong(Green Gram),Kharif,1,1.0
+RUPNAGAR,Moong(Green Gram),Rabi,3,0.6667
+RUPNAGAR,Peas & beans (Pulses),Rabi,1,0.5714
+RUPNAGAR,Rapeseed &Mustard,Rabi,22,1.0189
+RUPNAGAR,Rice,Kharif,23,3.5739
+RUPNAGAR,Sesamum,Kharif,22,0.2485
+RUPNAGAR,Sugarcane,Whole Year,19,62.5898
+RUPNAGAR,Sunflower,Rabi,1,2.0
+RUPNAGAR,Urad,Kharif,13,0.5188
+RUPNAGAR,Wheat,Rabi,23,4.0753
+RUPNAGAR,other oilseeds,Rabi,1,1.0
+S,Arhar/Tur,Kharif,14,1.031
+S,Bajra,Kharif,3,1.0
+S,Barley,Rabi,3,3.6667
+S,Gram,Rabi,10,1.01
+S,Maize,Kharif,14,3.7388
+S,Masoor,Rabi,14,0.5975
+S,Moong(Green Gram),Rabi,3,0.6444
+S,Rapeseed &Mustard,Rabi,7,1.0655
+S,Rice,Kharif,14,3.4529
+S,Sesamum,Kharif,4,0.25
+S,Sugarcane,Whole Year,10,61.7167
+S,Sunflower,Rabi,5,1.8344
+S,Urad,Kharif,14,0.7702
+S,Wheat,Rabi,14,4.418
+S,other oilseeds,Rabi,1,1.25
+SANGRUR,Arhar/Tur,Kharif,23,0.8884
+SANGRUR,Bajra,Kharif,16,1.0
+SANGRUR,Barley,Rabi,23,3.8473
+SANGRUR,Cotton(lint),Kharif,22,3.1385
+SANGRUR,Cotton(lint),Whole Year,1,1.5714
+SANGRUR,Gram,Rabi,18,1.1759
+SANGRUR,Groundnut,Kharif,11,1.0152
+SANGRUR,Guar seed,Kharif,6,0.8667
+SANGRUR,Guar seed,Whole Year,3,0.9333
+SANGRUR,Maize,Kharif,16,2.9792
+SANGRUR,Masoor,Rabi,1,1.0
+SANGRUR,Moong(Green Gram),Kharif,21,0.8588
+SANGRUR,Moong(Green Gram),Rabi,3,1.2889
+SANGRUR,Moong(Green Gram),Whole Year,1,0.7231
+SANGRUR,Moth,Kharif,3,1.0
+SANGRUR,Other Rabi pulses,Rabi,1,1.0
+SANGRUR,Peas & beans (Pulses),Rabi,14,1.3685
+SANGRUR,Rapeseed &Mustard,Rabi,22,1.2017
+SANGRUR,Rice,Kharif,23,4.4174
+SANGRUR,Sesamum,Kharif,1,0.0
+SANGRUR,Sugarcane,Whole Year,19,74.8136
+SANGRUR,Sunflower,Rabi,1,2.0
+SANGRUR,Wheat,Rabi,23,4.8808
+SHAHID BHAGAT SINGH NAGAR,Maize,Kharif,1,4.3636
+SHAHID BHAGAT SINGH NAGAR,Moong(Green Gram),Rabi,1,1.0
+SHAHID BHAGAT SINGH NAGAR,Rapeseed &Mustard,Rabi,1,1.4545
+SHAHID BHAGAT SINGH NAGAR,Rice,Kharif,1,4.1833
+SHAHID BHAGAT SINGH NAGAR,Sugarcane,Whole Year,1,76.3333
+SHAHID BHAGAT SINGH NAGAR,Sunflower,Rabi,1,2.0
+SHAHID BHAGAT SINGH NAGAR,Wheat,Rabi,1,5.0779
+SHAHID BHAGAT SINGH NAGAR,other oilseeds,Rabi,1,1.5
+TARN TARAN,Arhar/Tur,Kharif,14,0.8643
+TARN TARAN,Bajra,Kharif,1,1.0
+TARN TARAN,Cotton(lint),Kharif,7,3.6905
+TARN TARAN,Gram,Rabi,1,1.0
+TARN TARAN,Maize,Kharif,11,3.4545
+TARN TARAN,Masoor,Rabi,7,0.7243
+TARN TARAN,Moong(Green Gram),Kharif,14,0.641
+TARN TARAN,Moong(Green Gram),Rabi,3,0.9808
+TARN TARAN,Peas & beans (Pulses),Rabi,11,1.0182
+TARN TARAN,Rapeseed &Mustard,Rabi,6,1.4548
+TARN TARAN,Rice,Kharif,14,3.2772
+TARN TARAN,Sesamum,Kharif,14,0.3677
+TARN TARAN,Sugarcane,Whole Year,5,72.2
+TARN TARAN,Sunflower,Rabi,1,2.0
+TARN TARAN,Urad,Kharif,4,0.0
+TARN TARAN,Wheat,Rabi,14,4.558

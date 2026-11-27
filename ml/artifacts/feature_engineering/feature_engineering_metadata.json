@@ -1,0 +1,90 @@
+{
+  "engine_a": {
+    "numeric_features": [
+      "area_hectares",
+      "log_area_hectares",
+      "start_year",
+      "years_since_1997",
+      "prev_year_yield",
+      "has_prev_year_yield",
+      "hist_district_crop_season_mean",
+      "hist_district_crop_season_std",
+      "hist_rolling_3yr_yield",
+      "hist_state_crop_season_mean",
+      "hist_crop_mean",
+      "hist_district_vs_state_ratio",
+      "area_vs_hist_district_ratio",
+      "hist_years_observed"
+    ],
+    "categorical_features": [
+      "state",
+      "district",
+      "crop",
+      "season",
+      "crop_season",
+      "state_crop"
+    ],
+    "target": "yield_tonnes_per_hectare",
+    "train_rows": 94734,
+    "val_rows": 12044,
+    "test_rows": 12479,
+    "transformed_dim": 1076,
+    "val_transformed_shape": [
+      12044,
+      1076
+    ],
+    "test_transformed_shape": [
+      12479,
+      1076
+    ],
+    "train_has_prev_year_pct": 85.72,
+    "val_has_prev_year_pct": 90.0,
+    "test_has_prev_year_pct": 91.55
+  },
+  "engine_b": {
+    "all_features": [
+      "N",
+      "P",
+      "K",
+      "temperature",
+      "humidity",
+      "ph",
+      "rainfall",
+      "npk_total",
+      "n_to_p_ratio",
+      "n_to_k_ratio",
+      "p_to_k_ratio",
+      "n_share",
+      "p_share",
+      "k_share",
+      "temp_humidity_index",
+      "moisture_supply_index",
+      "ph_acidic_flag",
+      "ph_neutral_flag",
+      "ph_alkaline_flag"
+    ],
+    "feature_count": 19,
+    "train_rows": 1760,
+    "test_rows": 440,
+    "transformed_dim": 19,
+    "test_transformed_shape": [
+      440,
+      19
+    ]
+  },
+  "punjab_weather_supplement": {
+    "rows": 98,
+    "districts": [
+      "Amritsar",
+      "Ludhiana"
+    ],
+    "seasons": [
+      "Kharif",
+      "Rabi"
+    ],
+    "year_range": [
+      1996,
+      2020
+    ]
+  }
+}

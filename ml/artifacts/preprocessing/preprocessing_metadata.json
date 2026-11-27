@@ -1,0 +1,232 @@
+{
+  "validation": {
+    "crop_production": {
+      "dataset_name": "crop_production",
+      "row_count": 345407,
+      "column_count": 10,
+      "is_valid": true,
+      "issues": [
+        {
+          "check_name": "missing_Crop",
+          "severity": "WARNING",
+          "message": "Column 'Crop' has 32 missing values.",
+          "affected_rows": 32
+        },
+        {
+          "check_name": "missing_Season",
+          "severity": "WARNING",
+          "message": "Column 'Season' has 1 missing values.",
+          "affected_rows": 1
+        },
+        {
+          "check_name": "missing_Area",
+          "severity": "WARNING",
+          "message": "Column 'Area' has 33 missing values.",
+          "affected_rows": 33
+        },
+        {
+          "check_name": "missing_Production",
+          "severity": "WARNING",
+          "message": "Column 'Production' has 4993 missing values.",
+          "affected_rows": 4993
+        },
+        {
+          "check_name": "missing_Yield",
+          "severity": "WARNING",
+          "message": "Column 'Yield' has 33 missing values.",
+          "affected_rows": 33
+        },
+        {
+          "check_name": "zero_production",
+          "severity": "WARNING",
+          "message": "Found 1024 rows with Production == 0.",
+          "affected_rows": 1024
+        },
+        {
+          "check_name": "masked_missing_production",
+          "severity": "WARNING",
+          "message": "Found 4960 rows where Production is NaN but Yield == 0.0.",
+          "affected_rows": 4960
+        }
+      ]
+    },
+    "crop_recommendation": {
+      "dataset_name": "Crop_recommendation",
+      "row_count": 2200,
+      "column_count": 8,
+      "is_valid": true,
+      "issues": []
+    },
+    "weather": {
+      "dataset_name": "nasa_power_daily",
+      "row_count": 17532,
+      "column_count": 10,
+      "is_valid": true,
+      "issues": []
+    }
+  },
+  "cleaning_audit": {
+    "crop_production": {
+      "dataset_name": "crop_production",
+      "steps": [
+        {
+          "step": "drop_exact_duplicates",
+          "rows_before": 345407,
+          "rows_after": 345407,
+          "rows_removed": 0,
+          "reason": "Remove exact duplicate rows."
+        },
+        {
+          "step": "filter_target_crops",
+          "rows_before": 345407,
+          "rows_after": 120760,
+          "rows_removed": 224647,
+          "reason": "Retain only the 10 major target crops."
+        },
+        {
+          "step": "exclude_incomplete_years",
+          "rows_before": 120760,
+          "rows_after": 120657,
+          "rows_removed": 103,
+          "reason": "Exclude incomplete years ['2020-21'] (319 rows, single state)."
+        },
+        {
+          "step": "drop_missing_and_invalid_area",
+          "rows_before": 120657,
+          "rows_after": 119653,
+          "rows_removed": 1004,
+          "reason": "Drop missing Crop/Season/Area/Production (prevents masked Yield=0.0) and Area <= 0."
+        },
+        {
+          "step": "drop_non_positive_production",
+          "rows_before": 119653,
+          "rows_after": 119403,
+          "rows_removed": 250,
+          "reason": "Drop Production <= 0 (e.g., large-area rows with unreported zero production)."
+        },
+        {
+          "step": "verify_tonnes_units",
+          "rows_before": 119403,
+          "rows_after": 119403,
+          "rows_removed": 0,
+          "reason": "Ensure all records are standardized to Tonnes."
+        },
+        {
+          "step": "drop_invalid_districts",
+          "rows_before": 119403,
+          "rows_after": 119320,
+          "rows_removed": 83,
+          "reason": "Drop verified invalid/truncated district entries: [('Punjab', 'S'), ('Telangana', 'DIU')]."
+        },
+        {
+          "step": "remove_agronomic_outliers",
+          "rows_before": 119320,
+          "rows_after": 119257,
+          "rows_removed": 63,
+          "reason": "Remove physically impossible data-entry errors exceeding crop agronomic ceilings."
+        }
+      ],
+      "notes": [
+        "Converted 6286 'Cotton(lint)' rows from Bales to Tonnes (factor=0.17).",
+        "Removed extreme yield outliers (> agronomic ceiling) by crop: {'Cotton': 24, 'Maize': 13, 'Mustard': 5, 'Pigeon Pea': 5, 'Rice': 4, 'Soybean': 4, 'Sugarcane': 4, 'Chickpea': 2, 'Groundnut': 2}"
+      ]
+    },
+    "crop_recommendation": {
+      "dataset_name": "Crop_recommendation",
+      "steps": [
+        {
+          "step": "drop_exact_duplicates",
+          "rows_before": 2200,
+          "rows_after": 2200,
+          "rows_removed": 0,
+          "reason": "Remove exact duplicate rows."
+        },
+        {
+          "step": "drop_missing",
+          "rows_before": 2200,
+          "rows_after": 2200,
+          "rows_removed": 0,
+          "reason": "Drop rows with missing values."
+        },
+        {
+          "step": "enforce_physical_bounds",
+          "rows_before": 2200,
+          "rows_after": 2200,
+          "rows_removed": 0,
+          "reason": "Ensure NPK, temperature, humidity, pH, and rainfall are within valid physical bounds."
+        }
+      ],
+      "notes": []
+    }
+  },
+  "engine_a_yield": {
+    "target_crops": [
+      "Chickpea",
+      "Cotton",
+      "Groundnut",
+      "Maize",
+      "Mustard",
+      "Pigeon Pea",
+      "Rice",
+      "Soybean",
+      "Sugarcane",
+      "Wheat"
+    ],
+    "total_cleaned_rows": 119257,
+    "train_rows": 94734,
+    "val_rows": 12044,
+    "test_rows": 12479,
+    "train_year_range": [
+      1997,
+      2015
+    ],
+    "val_year_range": [
+      2016,
+      2017
+    ],
+    "test_year_range": [
+      2018,
+      2019
+    ],
+    "transformed_feature_count": 714,
+    "val_transformed_shape": [
+      12044,
+      714
+    ],
+    "test_transformed_shape": [
+      12479,
+      714
+    ]
+  },
+  "engine_b_recommendation": {
+    "classes": [
+      "apple",
+      "banana",
+      "blackgram",
+      "chickpea",
+      "coconut",
+      "coffee",
+      "cotton",
+      "grapes",
+      "jute",
+      "kidneybeans",
+      "lentil",
+      "maize",
+      "mango",
+      "mothbeans",
+      "mungbean",
+      "muskmelon",
+      "orange",
+      "papaya",
+      "pigeonpeas",
+      "pomegranate",
+      "rice",
+      "watermelon"
+    ],
+    "num_classes": 22,
+    "total_cleaned_rows": 2200,
+    "train_rows": 1760,
+    "test_rows": 440,
+    "transformed_feature_count": 7
+  }
+}

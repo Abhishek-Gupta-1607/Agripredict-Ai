@@ -1,0 +1,811 @@
+
+================================================================================
+ DATASET: Crop Production (India Historical)
+================================================================================
+
+
+------------------------------------------------------------
+ 1. Basic Information
+------------------------------------------------------------
+
+  Filename:        crop_production.csv
+  File path:       /Users/abhishekgupta/Music/AgriPredict-AI/data/raw/crop_production.csv
+  File size:       29.6 MB
+  Rows:            345,407
+  Columns:         10
+  Column names:    ['State', 'District', 'Crop', 'Year', 'Season', 'Area', 'Area Units', 'Production', 'Production Units', 'Yield']
+  Memory usage:    138.32 MB
+
+------------------------------------------------------------
+ 2. Data Types
+------------------------------------------------------------
+
+  State                           str            
+  District                        str            
+  Crop                            str            
+  Year                            str            
+  Season                          str            
+  Area                            float64        
+  Area Units                      str            
+  Production                      float64        
+  Production Units                str            
+  Yield                           float64        
+
+------------------------------------------------------------
+ 3. First 5 Rows
+------------------------------------------------------------
+
+                         State                  District      Crop     Year      Season    Area Area Units  Production Production Units     Yield
+0  Andaman and Nicobar Islands                  NICOBARS  Arecanut  2001-02      Kharif  1254.0    Hectare      2061.0           Tonnes  1.643541
+1  Andaman and Nicobar Islands                  NICOBARS  Arecanut  2002-03  Whole Year  1258.0    Hectare      2083.0           Tonnes  1.655803
+2  Andaman and Nicobar Islands                  NICOBARS  Arecanut  2003-04  Whole Year  1261.0    Hectare      1525.0           Tonnes  1.209358
+3  Andaman and Nicobar Islands  NORTH AND MIDDLE ANDAMAN  Arecanut  2001-02      Kharif  3100.0    Hectare      5239.0           Tonnes  1.690000
+4  Andaman and Nicobar Islands            SOUTH ANDAMANS  Arecanut  2002-03  Whole Year  3105.0    Hectare      5267.0           Tonnes  1.696296
+
+------------------------------------------------------------
+ 4. Last 5 Rows
+------------------------------------------------------------
+
+          State     District Crop     Year Season  Area Area Units  Production Production Units  Yield
+345402  Manipur  IMPHAL WEST  NaN  2019-20   Rabi   NaN    Hectare         NaN           Tonnes    NaN
+345403  Manipur     SENAPATI  NaN  2019-20   Rabi   NaN    Hectare         NaN           Tonnes    NaN
+345404  Manipur   TAMENGLONG  NaN  2019-20   Rabi   NaN    Hectare         NaN           Tonnes    NaN
+345405  Manipur      THOUBAL  NaN  2019-20   Rabi   NaN    Hectare         NaN           Tonnes    NaN
+345406  Manipur       UKHRUL  NaN  2019-20   Rabi   NaN    Hectare         NaN           Tonnes    NaN
+
+------------------------------------------------------------
+ 5. Missing Values
+------------------------------------------------------------
+
+                  Missing Count  Missing %
+State                         0       0.00
+District                      0       0.00
+Crop                         32       0.01
+Year                          0       0.00
+Season                        1       0.00
+Area                         33       0.01
+Area Units                    0       0.00
+Production                 4993       1.45
+Production Units              0       0.00
+Yield                        33       0.01
+
+  Total missing cells: 5,092 out of 3,454,070 (0.15%)
+
+------------------------------------------------------------
+ 6. Duplicate Records
+------------------------------------------------------------
+
+  Exact duplicate rows: 0 (0.00%)
+
+------------------------------------------------------------
+ 7. Summary Statistics (Numerical)
+------------------------------------------------------------
+
+               count         mean           std    min      25%    50%        75%           max  skewness   kurtosis
+Area        345374.0   11670.1913  4.583843e+04  0.004  74.0000  532.0  4110.0000  8.580100e+06   41.8497  5419.2857
+Production  340414.0  958371.1487  2.152986e+07  0.000  87.0000  717.0  7176.0000  1.597800e+09   35.8750  1584.4023
+Yield       345374.0      79.4076  9.166287e+02  0.000   0.5467    1.0     2.4671  4.395833e+04   14.7650   260.5757
+
+------------------------------------------------------------
+ 8. Outlier Analysis (IQR Method)
+------------------------------------------------------------
+
+  Area                            Q1=       74.00  Q3=     4110.00  IQR=     4036.00  Lower=    -5980.00  Upper=    10164.00  Outliers=57,546 (16.7%)
+  Production                      Q1=       87.00  Q3=     7176.00  IQR=     7089.00  Lower=   -10546.50  Upper=    17809.50  Outliers=60,092 (17.7%)
+  Yield                           Q1=        0.55  Q3=        2.47  IQR=        1.92  Lower=       -2.33  Upper=        5.35  Outliers=51,569 (14.9%)
+
+------------------------------------------------------------
+ 9. Categorical Column Analysis
+------------------------------------------------------------
+
+
+  Column: State
+  Unique values: 36
+  Top 15 values:
+State
+Uttar Pradesh     44781
+Madhya Pradesh    29906
+Karnataka         27493
+Bihar             24697
+Rajasthan         20363
+Tamil Nadu        18525
+Assam             18186
+Maharashtra       17922
+Andhra Pradesh    16363
+Odisha            16153
+Chhattisgarh      15285
+Gujarat           14053
+West Bengal       12596
+Haryana            8305
+Uttarakhand        6702
+  Bottom 5 values:
+State
+Dadra and Nagar Haveli    332
+Delhi                     203
+Chandigarh                124
+Daman and Diu              44
+Laddakh                     1
+
+  Column: District
+  Unique values: 729
+  Top 15 values:
+District
+BILASPUR          1244
+BIJAPUR           1218
+AURANGABAD        1164
+DAVANGERE         1151
+HAVERI            1147
+HASSAN            1143
+BELGAUM           1137
+TUMKUR            1116
+BELLARY           1085
+CHITRADURGA       1080
+DHARWAD           1071
+CHAMARAJANAGAR    1024
+SHIMOGA           1010
+KADAPA            1008
+MANDYA            1005
+  Bottom 5 values:
+District
+MAJULI                                          2
+WEST KARBI ANGLONG                              2
+SOUTH SALMARA MANCACHAR                         1
+THE DADRA AND NAGAR HAVELI AND DAMAN AND DIU    1
+MUMBAI                                          1
+
+  Column: Crop
+  Unique values: 56
+  Top 15 values:
+Crop
+Rice                 21611
+Maize                20507
+Moong(Green Gram)    15101
+Urad                 14581
+Sesamum              13049
+Groundnut            12586
+Wheat                11248
+Rapeseed &Mustard    11034
+Sugarcane            10942
+Arhar/Tur            10895
+Potato               10756
+Onion                10675
+Gram                 10474
+Jowar                 9769
+Dry chillies          8971
+  Bottom 5 values:
+Crop
+other oilseeds         1240
+Oilseeds total          702
+Cardamom                575
+Other Summer Pulses      67
+Dry Ginger                3
+
+  Column: Year
+  Unique values: 24
+  Value counts:
+Year
+2019-20    19296
+2018-19    18302
+2017-18    18008
+2016-17    17418
+2015-16    16339
+2013-14    16178
+2011-12    16132
+2014-15    15587
+2009-10    15341
+2012-13    15279
+2008-09    15150
+2010-11    14889
+2007-08    14681
+2006-07    14678
+2003-04    14662
+2002-03    14182
+2004-05    14151
+2005-06    14063
+2000-01    13593
+2001-02    13307
+1999-00    13013
+1998-99    12290
+1997-98     8549
+2020-21      319
+
+  Column: Season
+  Unique values: 6
+  Value counts:
+Season
+Kharif        138400
+Rabi          100977
+Whole Year     68689
+Summer         22101
+Winter          8250
+Autumn          6989
+
+  Column: Area Units
+  Unique values: 1
+  Value counts:
+Area Units
+Hectare    345407
+
+  Column: Production Units
+  Unique values: 3
+  Value counts:
+Production Units
+Tonnes    331686
+Bales      10794
+Nuts        2927
+
+------------------------------------------------------------
+ 10. Correlation Matrix (Top Pairs)
+------------------------------------------------------------
+
+ Feature 1  Feature 2  Correlation
+Production      Yield     0.437400
+      Area Production     0.048521
+      Area      Yield     0.000426
+------------------------------------------------------------
+ 11. Crop Production - Domain-Specific Analysis
+------------------------------------------------------------
+
+  Year range: <StringArray>
+['2001-02', '2002-03', '2003-04', '2004-05', '2005-06']
+Length: 5, dtype: str ... (showing first 5)
+  Total unique years: 24
+  Year range: 1997-98 to 2020-21
+
+  Total unique states/UTs: 36
+    Andaman and Nicobar Islands: 728 records
+    Andhra Pradesh: 16,363 records
+    Arunachal Pradesh: 4,345 records
+    Assam: 18,186 records
+    Bihar: 24,697 records
+    Chandigarh: 124 records
+    Chhattisgarh: 15,285 records
+    Dadra and Nagar Haveli: 332 records
+    Daman and Diu: 44 records
+    Delhi: 203 records
+    Goa: 399 records
+    Gujarat: 14,053 records
+    Haryana: 8,305 records
+    Himachal Pradesh: 5,043 records
+    Jammu and Kashmir: 4,348 records
+    Jharkhand: 5,004 records
+    Karnataka: 27,493 records
+    Kerala: 4,870 records
+    Laddakh: 1 records
+    Madhya Pradesh: 29,906 records
+    Maharashtra: 17,922 records
+    Manipur: 3,120 records
+    Meghalaya: 4,322 records
+    Mizoram: 2,112 records
+    Nagaland: 5,676 records
+    Odisha: 16,153 records
+    Puducherry: 1,127 records
+    Punjab: 4,142 records
+    Rajasthan: 20,363 records
+    Sikkim: 876 records
+    Tamil Nadu: 18,525 records
+    Telangana: 4,704 records
+    Tripura: 2,557 records
+    Uttar Pradesh: 44,781 records
+    Uttarakhand: 6,702 records
+    West Bengal: 12,596 records
+
+  Total unique districts: 729
+
+  Total unique crops: 56
+  Crops: ['Arecanut', 'Arhar/Tur', 'Bajra', 'Banana', 'Barley', 'Black pepper', 'Cardamom', 'Cashewnut', 'Castor seed', 'Coconut', 'Coriander', 'Cotton(lint)', 'Cowpea(Lobia)', 'Dry Ginger', 'Dry chillies', 'Garlic', 'Ginger', 'Gram', 'Groundnut', 'Guar seed', 'Horse-gram', 'Jowar', 'Jute', 'Khesari', 'Linseed', 'Maize', 'Masoor', 'Mesta', 'Moong(Green Gram)', 'Moth', 'Niger seed', 'Oilseeds total', 'Onion', 'Other Cereals', 'Other Kharif pulses', 'Other Rabi pulses', 'Other Summer Pulses', 'Peas & beans (Pulses)', 'Potato', 'Ragi', 'Rapeseed &Mustard', 'Rice', 'Safflower', 'Sannhamp', 'Sesamum', 'Small millets', 'Soyabean', 'Sugarcane', 'Sunflower', 'Sweet potato', 'Tapioca', 'Tobacco', 'Turmeric', 'Urad', 'Wheat', 'other oilseeds']
+
+  Seasons: ['Kharif', 'Whole Year', 'Rabi', 'Autumn', 'Summer', 'Winter', nan]
+
+  Area Units: <StringArray>
+['Hectare']
+Length: 1, dtype: str
+  Production Units: <StringArray>
+['Tonnes', 'Nuts', 'Bales']
+Length: 3, dtype: str
+
+  Zero Area rows: 0
+  Negative Area rows: 0
+  Zero Production rows: 1024
+  Negative Production rows: 0
+  Zero Yield rows: 5984
+  Negative Yield rows: 0
+  NaN Yield rows: 33
+
+  Target Crop Coverage:
+    Wheat: 11,248 records, Yield range: 0.0000 - 7.4615, Mean yield: 2.2208, States: 31, Districts: 619
+    Rice: 21,611 records, Yield range: 0.0000 - 223.7273, Mean yield: 2.0984, States: 35, Districts: 696
+    Maize: 20,507 records, Yield range: 0.0000 - 1494.0000, Mean yield: 2.6534, States: 33, Districts: 694
+    Cotton: Not exact match, but found similar: ['Cotton(lint)']
+    Sugarcane: 10,942 records, Yield range: 0.0000 - 500.4915, Mean yield: 55.3727, States: 32, Districts: 645
+    Soybean: NOT FOUND in dataset
+    Groundnut: 12,586 records, Yield range: 0.0000 - 49.0000, Mean yield: 1.3113, States: 29, Districts: 580
+    Mustard: Not exact match, but found similar: ['Rapeseed &Mustard']
+    Gram: 10,474 records, Yield range: 0.0000 - 13.0833, Mean yield: 0.8788, States: 29, Districts: 631
+    Arhar/Tur: 10,895 records, Yield range: 0.0000 - 270.0000, Mean yield: 0.8746, States: 31, Districts: 648
+
+================================================================================
+ DATASET: Crop Recommendation
+================================================================================
+
+
+------------------------------------------------------------
+ 1. Basic Information
+------------------------------------------------------------
+
+  Filename:        Crop_recommendation.csv
+  File path:       /Users/abhishekgupta/Music/AgriPredict-AI/data/raw/Crop_recommendation.csv
+  File size:       146.5 KB
+  Rows:            2,200
+  Columns:         8
+  Column names:    ['N', 'P', 'K', 'temperature', 'humidity', 'ph', 'rainfall', 'label']
+  Memory usage:    0.24 MB
+
+------------------------------------------------------------
+ 2. Data Types
+------------------------------------------------------------
+
+  N                               int64          
+  P                               int64          
+  K                               int64          
+  temperature                     float64        
+  humidity                        float64        
+  ph                              float64        
+  rainfall                        float64        
+  label                           str            
+
+------------------------------------------------------------
+ 3. First 5 Rows
+------------------------------------------------------------
+
+    N   P   K  temperature   humidity        ph    rainfall label
+0  90  42  43    20.879744  82.002744  6.502985  202.935536  rice
+1  85  58  41    21.770462  80.319644  7.038096  226.655537  rice
+2  60  55  44    23.004459  82.320763  7.840207  263.964248  rice
+3  74  35  40    26.491096  80.158363  6.980401  242.864034  rice
+4  78  42  42    20.130175  81.604873  7.628473  262.717340  rice
+
+------------------------------------------------------------
+ 4. Last 5 Rows
+------------------------------------------------------------
+
+        N   P   K  temperature   humidity        ph    rainfall   label
+2195  107  34  32    26.774637  66.413269  6.780064  177.774507  coffee
+2196   99  15  27    27.417112  56.636362  6.086922  127.924610  coffee
+2197  118  33  30    24.131797  67.225123  6.362608  173.322839  coffee
+2198  117  32  34    26.272418  52.127394  6.758793  127.175293  coffee
+2199  104  18  30    23.603016  60.396475  6.779833  140.937041  coffee
+
+------------------------------------------------------------
+ 5. Missing Values
+------------------------------------------------------------
+
+             Missing Count  Missing %
+N                        0        0.0
+P                        0        0.0
+K                        0        0.0
+temperature              0        0.0
+humidity                 0        0.0
+ph                       0        0.0
+rainfall                 0        0.0
+label                    0        0.0
+
+  Total missing cells: 0 out of 17,600 (0.00%)
+
+------------------------------------------------------------
+ 6. Duplicate Records
+------------------------------------------------------------
+
+  Exact duplicate rows: 0 (0.00%)
+
+------------------------------------------------------------
+ 7. Summary Statistics (Numerical)
+------------------------------------------------------------
+
+              count      mean      std      min      25%      50%       75%       max  skewness  kurtosis
+N            2200.0   50.5518  36.9173   0.0000  21.0000  37.0000   84.2500  140.0000    0.5097   -1.0582
+P            2200.0   53.3627  32.9859   5.0000  28.0000  51.0000   68.0000  145.0000    1.0108    0.8603
+K            2200.0   48.1491  50.6479   5.0000  20.0000  32.0000   49.0000  205.0000    2.3752    4.4494
+temperature  2200.0   25.6162   5.0637   8.8257  22.7694  25.5987   28.5617   43.6755    0.1849    1.2326
+humidity     2200.0   71.4818  22.2638  14.2580  60.2620  80.4731   89.9488   99.9819   -1.0917    0.3021
+ph           2200.0    6.4695   0.7739   3.5048   5.9717   6.4250    6.9236    9.9351    0.2839    1.6556
+rainfall     2200.0  103.4637  54.9584  20.2113  64.5517  94.8676  124.2675  298.5601    0.9658    0.6071
+
+------------------------------------------------------------
+ 8. Outlier Analysis (IQR Method)
+------------------------------------------------------------
+
+  N                               Q1=       21.00  Q3=       84.25  IQR=       63.25  Lower=      -73.88  Upper=      179.12  Outliers=0 (0.0%)
+  P                               Q1=       28.00  Q3=       68.00  IQR=       40.00  Lower=      -32.00  Upper=      128.00  Outliers=138 (6.3%)
+  K                               Q1=       20.00  Q3=       49.00  IQR=       29.00  Lower=      -23.50  Upper=       92.50  Outliers=200 (9.1%)
+  temperature                     Q1=       22.77  Q3=       28.56  IQR=        5.79  Lower=       14.08  Upper=       37.25  Outliers=86 (3.9%)
+  humidity                        Q1=       60.26  Q3=       89.95  IQR=       29.69  Lower=       15.73  Upper=      134.48  Outliers=30 (1.4%)
+  ph                              Q1=        5.97  Q3=        6.92  IQR=        0.95  Lower=        4.54  Upper=        8.35  Outliers=57 (2.6%)
+  rainfall                        Q1=       64.55  Q3=      124.27  IQR=       59.72  Lower=      -25.02  Upper=      213.84  Outliers=100 (4.5%)
+
+------------------------------------------------------------
+ 9. Categorical Column Analysis
+------------------------------------------------------------
+
+
+  Column: label
+  Unique values: 22
+  Value counts:
+label
+rice           100
+maize          100
+chickpea       100
+kidneybeans    100
+pigeonpeas     100
+mothbeans      100
+mungbean       100
+blackgram      100
+lentil         100
+pomegranate    100
+banana         100
+mango          100
+grapes         100
+watermelon     100
+muskmelon      100
+apple          100
+orange         100
+papaya         100
+coconut        100
+cotton         100
+jute           100
+coffee         100
+
+------------------------------------------------------------
+ 10. Correlation Matrix (Top Pairs)
+------------------------------------------------------------
+
+  Feature 1   Feature 2  Correlation
+          P           K     0.736232
+          N           P    -0.231460
+temperature    humidity     0.205320
+          K    humidity     0.190859
+          N    humidity     0.190688
+          K          ph    -0.169503
+          K temperature    -0.160387
+          N           K    -0.140512
+          P          ph    -0.138019
+          P temperature    -0.127541
+          P    humidity    -0.118734
+         ph    rainfall    -0.109069
+          N          ph     0.096683
+   humidity    rainfall     0.094423
+          P    rainfall    -0.063839
+------------------------------------------------------------
+ 11. Crop Recommendation - Domain-Specific Analysis
+------------------------------------------------------------
+
+  Crops in dataset: ['apple', 'banana', 'blackgram', 'chickpea', 'coconut', 'coffee', 'cotton', 'grapes', 'jute', 'kidneybeans', 'lentil', 'maize', 'mango', 'mothbeans', 'mungbean', 'muskmelon', 'orange', 'papaya', 'pigeonpeas', 'pomegranate', 'rice', 'watermelon']
+  Total crops: 22
+
+  Samples per crop:
+    rice: 100
+    maize: 100
+    chickpea: 100
+    kidneybeans: 100
+    pigeonpeas: 100
+    mothbeans: 100
+    mungbean: 100
+    blackgram: 100
+    lentil: 100
+    pomegranate: 100
+    banana: 100
+    mango: 100
+    grapes: 100
+    watermelon: 100
+    muskmelon: 100
+    apple: 100
+    orange: 100
+    papaya: 100
+    coconut: 100
+    cotton: 100
+    jute: 100
+    coffee: 100
+
+  Feature ranges (agricultural context):
+    N: min=0.00, max=140.00, mean=50.55, std=36.92
+    P: min=5.00, max=145.00, mean=53.36, std=32.99
+    K: min=5.00, max=205.00, mean=48.15, std=50.65
+    temperature: min=8.83, max=43.68, mean=25.62, std=5.06
+    humidity: min=14.26, max=99.98, mean=71.48, std=22.26
+    ph: min=3.50, max=9.94, mean=6.47, std=0.77
+    rainfall: min=20.21, max=298.56, mean=103.46, std=54.96
+
+================================================================================
+ DATASET: NASA POWER Daily Weather
+================================================================================
+
+
+------------------------------------------------------------
+ 1. Basic Information
+------------------------------------------------------------
+
+  Filename:        nasa_power_daily.csv
+  File path:       /Users/abhishekgupta/Music/AgriPredict-AI/data/raw/weather/nasa_power_daily.csv
+  File size:       1.1 MB
+  Rows:            17,532
+  Columns:         10
+  Column names:    ['date', 'T2M', 'T2M_MAX', 'T2M_MIN', 'PRECTOTCORR', 'RH2M', 'state', 'district', 'latitude', 'longitude']
+  Memory usage:    3.80 MB
+
+------------------------------------------------------------
+ 2. Data Types
+------------------------------------------------------------
+
+  date                            str            
+  T2M                             float64        
+  T2M_MAX                         float64        
+  T2M_MIN                         float64        
+  PRECTOTCORR                     float64        
+  RH2M                            float64        
+  state                           str            
+  district                        str            
+  latitude                        float64        
+  longitude                       float64        
+
+------------------------------------------------------------
+ 3. First 5 Rows
+------------------------------------------------------------
+
+         date    T2M  T2M_MAX  T2M_MIN  PRECTOTCORR   RH2M   state  district  latitude  longitude
+0  1997-01-01  14.96    24.55     9.77          0.0  23.84  Punjab  Ludhiana      30.9      75.85
+1  1997-01-02  14.21    23.50     8.51          0.0  22.50  Punjab  Ludhiana      30.9      75.85
+2  1997-01-03  15.53    23.35     9.34          0.0  19.63  Punjab  Ludhiana      30.9      75.85
+3  1997-01-04  12.79    21.07     6.84          0.0  24.52  Punjab  Ludhiana      30.9      75.85
+4  1997-01-05  13.21    23.03     6.86          0.0  27.47  Punjab  Ludhiana      30.9      75.85
+
+------------------------------------------------------------
+ 4. Last 5 Rows
+------------------------------------------------------------
+
+             date    T2M  T2M_MAX  T2M_MIN  PRECTOTCORR   RH2M   state  district  latitude  longitude
+17527  2020-12-27  12.04    20.25     5.87         4.10  57.28  Punjab  Amritsar     31.63      74.87
+17528  2020-12-28   8.83    14.73     5.81         0.44  76.36  Punjab  Amritsar     31.63      74.87
+17529  2020-12-29   8.74    17.16     2.58         0.00  70.88  Punjab  Amritsar     31.63      74.87
+17530  2020-12-30   8.60    18.11     2.11         0.00  61.62  Punjab  Amritsar     31.63      74.87
+17531  2020-12-31   9.33    19.83     2.37         0.00  51.54  Punjab  Amritsar     31.63      74.87
+
+------------------------------------------------------------
+ 5. Missing Values
+------------------------------------------------------------
+
+             Missing Count  Missing %
+date                     0        0.0
+T2M                      0        0.0
+T2M_MAX                  0        0.0
+T2M_MIN                  0        0.0
+PRECTOTCORR              0        0.0
+RH2M                     0        0.0
+state                    0        0.0
+district                 0        0.0
+latitude                 0        0.0
+longitude                0        0.0
+
+  Total missing cells: 0 out of 175,320 (0.00%)
+
+------------------------------------------------------------
+ 6. Duplicate Records
+------------------------------------------------------------
+
+  Exact duplicate rows: 0 (0.00%)
+
+------------------------------------------------------------
+ 7. Summary Statistics (Numerical)
+------------------------------------------------------------
+
+               count     mean      std    min      25%     50%      75%     max  skewness  kurtosis
+T2M          17532.0  25.4835   8.4145   6.30  17.8900  27.035  32.6525   42.29   -0.2323   -1.1841
+T2M_MAX      17532.0  32.9297   7.8388  11.15  26.4700  33.990  39.0400   50.14   -0.2170   -0.9088
+T2M_MIN      17532.0  19.1185   8.3259  -0.97  11.7075  20.020  26.6900   35.93   -0.2325   -1.2184
+PRECTOTCORR  17532.0   1.7125   5.4294   0.00   0.0000   0.000   0.5800  120.00    6.7789   71.6962
+RH2M         17532.0  41.8180  17.7031   4.73  28.3000  40.525  54.1200   95.49    0.3068   -0.5721
+latitude     17532.0  31.2650   0.3650  30.90  30.9000  31.265  31.6300   31.63   -0.0000   -2.0002
+longitude    17532.0  75.3600   0.4900  74.87  74.8700  75.360  75.8500   75.85   -0.0000   -2.0002
+
+------------------------------------------------------------
+ 8. Outlier Analysis (IQR Method)
+------------------------------------------------------------
+
+  T2M                             Q1=       17.89  Q3=       32.65  IQR=       14.76  Lower=       -4.25  Upper=       54.80  Outliers=0 (0.0%)
+  T2M_MAX                         Q1=       26.47  Q3=       39.04  IQR=       12.57  Lower=        7.61  Upper=       57.89  Outliers=0 (0.0%)
+  T2M_MIN                         Q1=       11.71  Q3=       26.69  IQR=       14.98  Lower=      -10.77  Upper=       49.16  Outliers=0 (0.0%)
+  PRECTOTCORR                     Q1=        0.00  Q3=        0.58  IQR=        0.58  Lower=       -0.87  Upper=        1.45  Outliers=3,338 (19.0%)
+  RH2M                            Q1=       28.30  Q3=       54.12  IQR=       25.82  Lower=      -10.43  Upper=       92.85  Outliers=5 (0.0%)
+  latitude                        Q1=       30.90  Q3=       31.63  IQR=        0.73  Lower=       29.80  Upper=       32.73  Outliers=0 (0.0%)
+  longitude                       Q1=       74.87  Q3=       75.85  IQR=        0.98  Lower=       73.40  Upper=       77.32  Outliers=0 (0.0%)
+
+------------------------------------------------------------
+ 9. Categorical Column Analysis
+------------------------------------------------------------
+
+
+  Column: date
+  Unique values: 8766
+  Top 15 values:
+date
+1997-01-01    2
+1997-01-02    2
+1997-01-03    2
+1997-01-04    2
+1997-01-05    2
+1997-01-06    2
+1997-01-07    2
+1997-01-08    2
+1997-01-09    2
+1997-01-10    2
+1997-01-11    2
+1997-01-12    2
+1997-01-13    2
+1997-01-14    2
+1997-01-15    2
+  Bottom 5 values:
+date
+2020-12-27    2
+2020-12-28    2
+2020-12-29    2
+2020-12-30    2
+2020-12-31    2
+
+  Column: state
+  Unique values: 1
+  Value counts:
+state
+Punjab    17532
+
+  Column: district
+  Unique values: 2
+  Value counts:
+district
+Ludhiana    8766
+Amritsar    8766
+
+------------------------------------------------------------
+ 10. Correlation Matrix (Top Pairs)
+------------------------------------------------------------
+
+  Feature 1   Feature 2  Correlation
+   latitude   longitude    -1.000000
+        T2M     T2M_MIN     0.979504
+        T2M     T2M_MAX     0.973847
+    T2M_MAX     T2M_MIN     0.914419
+PRECTOTCORR        RH2M     0.415470
+    T2M_MAX        RH2M    -0.332853
+    T2M_MIN PRECTOTCORR     0.198529
+        T2M        RH2M    -0.157946
+        T2M PRECTOTCORR     0.112118
+       RH2M    latitude    -0.014379
+       RH2M   longitude     0.014379
+    T2M_MIN        RH2M    -0.010078
+        T2M    latitude     0.006326
+        T2M   longitude    -0.006326
+    T2M_MIN    latitude     0.005669
+------------------------------------------------------------
+ 11. Weather - Domain-Specific Analysis
+------------------------------------------------------------
+
+  Date range: 1997-01-01 00:00:00 to 2020-12-31 00:00:00
+  Total days: 8766
+
+  States: ['Punjab']
+  Districts: ['Amritsar', 'Ludhiana']
+  Unique lat-lon pairs: 2
+
+  Records per state-district:
+    Punjab - Amritsar: 8,766 records, date range: 1997-01-01 to 2020-12-31
+    Punjab - Ludhiana: 8,766 records, date range: 1997-01-01 to 2020-12-31
+
+  Column descriptions (NASA POWER):
+    T2M:           Temperature at 2 meters (°C) - daily mean
+    T2M_MAX:       Max temperature at 2 meters (°C)
+    T2M_MIN:       Min temperature at 2 meters (°C)
+    PRECTOTCORR:   Precipitation corrected (mm/day)
+    RH2M:          Relative humidity at 2 meters (%)
+
+  Data quality checks:
+    Negative precipitation rows: 0
+    Temperature > 50°C rows: 2
+    Temperature < -10°C rows: 0
+    Humidity > 100% rows: 0
+    Humidity < 0% rows: 0
+
+================================================================================
+ DATASET COMPATIBILITY ANALYSIS
+================================================================================
+
+
+------------------------------------------------------------
+ A. Crop Production ↔ Weather Data
+------------------------------------------------------------
+
+  Crop Production states (lowercase): 36
+  Weather states (lowercase): 1
+  Common states: {'punjab'}
+  CP states not in weather: {'maharashtra', 'chandigarh', 'sikkim', 'daman and diu', 'manipur', 'telangana', 'west bengal', 'gujarat', 'himachal pradesh', 'puducherry', 'haryana', 'arunachal pradesh', 'andhra pradesh', 'andaman and nicobar islands', 'laddakh', 'kerala', 'chhattisgarh', 'karnataka', 'dadra and nagar haveli', 'delhi', 'mizoram', 'rajasthan', 'odisha', 'goa', 'assam', 'meghalaya', 'jharkhand', 'jammu and kashmir', 'tripura', 'bihar', 'madhya pradesh', 'tamil nadu', 'uttar pradesh', 'uttarakhand', 'nagaland'}
+  Weather states not in CP: set()
+
+  Crop Production districts: 729
+  Weather districts: 2
+  Common districts: {'AMRITSAR', 'LUDHIANA'}
+
+  Crop Production year range: 1997-2020
+  Weather year range: 1997-2020
+  Overlapping years: [np.int32(1997), np.int32(1998), np.int32(1999), np.int32(2000), np.int32(2001), np.int32(2002), np.int32(2003), np.int32(2004), np.int32(2005), np.int32(2006), np.int32(2007), np.int32(2008), np.int32(2009), np.int32(2010), np.int32(2011), np.int32(2012), np.int32(2013), np.int32(2014), np.int32(2015), np.int32(2016), np.int32(2017), np.int32(2018), np.int32(2019), np.int32(2020)]
+
+------------------------------------------------------------
+ B. Crop Production ↔ Crop Recommendation
+------------------------------------------------------------
+
+  These datasets serve DIFFERENT ML tasks:
+    - Crop Production → Yield REGRESSION (predict tonnes/hectare)
+    - Crop Recommendation → Crop CLASSIFICATION (predict best crop)
+  They should NOT be merged. They are independent pipelines.
+  Crop Production has: State, District, Year, Season, Area, Production
+  Crop Recommendation has: N, P, K, temperature, humidity, pH, rainfall
+  No common join keys exist between them.
+
+  Crops in Recommendation dataset: ['apple', 'banana', 'blackgram', 'chickpea', 'coconut', 'coffee', 'cotton', 'grapes', 'jute', 'kidneybeans', 'lentil', 'maize', 'mango', 'mothbeans', 'mungbean', 'muskmelon', 'orange', 'papaya', 'pigeonpeas', 'pomegranate', 'rice', 'watermelon']
+  Crops also in Production dataset: ['banana', 'coconut', 'jute', 'maize', 'rice']
+  Crops in Recommendation but NOT in Production: ['apple', 'blackgram', 'chickpea', 'coffee', 'cotton', 'grapes', 'kidneybeans', 'lentil', 'mango', 'mothbeans', 'mungbean', 'muskmelon', 'orange', 'papaya', 'pigeonpeas', 'pomegranate', 'watermelon']
+
+------------------------------------------------------------
+ C. Crop Recommendation ↔ Weather Data
+------------------------------------------------------------
+
+  Crop Recommendation has its own temperature, humidity, rainfall columns.
+  It does NOT have state/district/date columns.
+  Therefore it CANNOT be merged with weather data.
+  The recommendation model will use its own built-in features.
+
+------------------------------------------------------------
+ D. Merge Strategy Summary
+------------------------------------------------------------
+
+  MERGEABLE:
+    - Crop Production + Weather → Enrich yield model with weather features
+      Join keys: State, District, Year/Season (needs date alignment)
+      Type: Many-to-many (daily weather → aggregate to season level)
+      LIMITATION: Weather data covers very few districts!
+
+  NOT MERGEABLE:
+    - Crop Recommendation is a standalone classification dataset
+    - No shared keys with production or weather data
+
+================================================================================
+ PROPOSED ML TASK DEFINITIONS
+================================================================================
+
+
+------------------------------------------------------------
+ Task 1: Crop Yield Prediction (Regression)
+------------------------------------------------------------
+
+  Dataset: crop_production.csv (possibly enriched with weather)
+  Target: Yield (tonnes/hectare) - already pre-computed in dataset
+  Features: State, District, Crop, Season, Year, Area
+            + Weather features IF weather data coverage is sufficient
+  Model type: Supervised regression
+  Validation: Time-based split (train on earlier years, test on later)
+  Key challenge: 345K rows but Yield column has NaN values to investigate
+
+------------------------------------------------------------
+ Task 2: Crop Recommendation (Classification)
+------------------------------------------------------------
+
+  Dataset: Crop_recommendation.csv
+  Target: label (crop name)
+  Features: N, P, K, temperature, humidity, ph, rainfall
+  Model type: Supervised multi-class classification
+  Validation: Stratified k-fold cross-validation
+  Key strength: Clean dataset, 2200 rows, balanced classes (100 per crop)
+
+------------------------------------------------------------
+ Task 3: Farm Advisory (Hybrid Engine)
+------------------------------------------------------------
+
+  Sources: Rule-based engine + RAG (PDF documents) + LLM
+  PDFs available: pau_kharif.pdf, pau_rabi.pdf
+  NOT an ML training task — built in Phase 7

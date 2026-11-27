@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background:#ffffff;">
+  <rect width="900" height="460" fill="#ffffff"/>
+  <text x="450.0" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">Median Crop Yield Trends Across India (1997-2019)</text>
+  <text x="450.0" y="52" text-anchor="middle" font-size="12" fill="#64748b">Using median yield (robust against extreme data-entry outliers); 2020-21 excluded (incomplete)</text>
+  <line x1="75" y1="400.0" x2="760" y2="400.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="65" y="404.0" text-anchor="end" font-size="11" fill="#475569">0.0</text>
+  <line x1="75" y1="352.9" x2="760" y2="352.9" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="65" y="356.9" text-anchor="end" font-size="11" fill="#475569">0.5</text>
+  <line x1="75" y1="305.7" x2="760" y2="305.7" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="65" y="309.7" text-anchor="end" font-size="11" fill="#475569">1.0</text>
+  <line x1="75" y1="258.6" x2="760" y2="258.6" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="65" y="262.6" text-anchor="end" font-size="11" fill="#475569">1.5</text>
+  <line x1="75" y1="211.4" x2="760" y2="211.4" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="65" y="215.4" text-anchor="end" font-size="11" fill="#475569">2.0</text>
+  <line x1="75" y1="164.3" x2="760" y2="164.3" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="65" y="168.3" text-anchor="end" font-size="11" fill="#475569">2.5</text>
+  <line x1="75" y1="117.1" x2="760" y2="117.1" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="65" y="121.1" text-anchor="end" font-size="11" fill="#475569">3.0</text>
+  <line x1="75" y1="70.0" x2="760" y2="70.0" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="65" y="74.0" text-anchor="end" font-size="11" fill="#475569">3.5</text>
+  <line x1="75.0" y1="70" x2="75.0" y2="400" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="75.0" y="420" text-anchor="middle" font-size="11" fill="#475569">1997</text>
+  <line x1="137.3" y1="70" x2="137.3" y2="400" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="137.3" y="420" text-anchor="middle" font-size="11" fill="#475569">1999</text>
+  <line x1="199.5" y1="70" x2="199.5" y2="400" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="199.5" y="420" text-anchor="middle" font-size="11" fill="#475569">2001</text>
+  <line x1="261.8" y1="70" x2="261.8" y2="400" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="261.8" y="420" text-anchor="middle" font-size="11" fill="#475569">2003</text>
+  <line x1="324.1" y1="70" x2="324.1" y2="400" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="324.1" y="420" text-anchor="middle" font-size="11" fill="#475569">2005</text>
+  <line x1="386.4" y1="70" x2="386.4" y2="400" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="386.4" y="420" text-anchor="middle" font-size="11" fill="#475569">2007</text>
+  <line x1="448.6" y1="70" x2="448.6" y2="400" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="448.6" y="420" text-anchor="middle" font-size="11" fill="#475569">2009</text>
+  <line x1="510.9" y1="70" x2="510.9" y2="400" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="510.9" y="420" text-anchor="middle" font-size="11" fill="#475569">2011</text>
+  <line x1="573.2" y1="70" x2="573.2" y2="400" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="573.2" y="420" text-anchor="middle" font-size="11" fill="#475569">2013</text>
+  <line x1="635.5" y1="70" x2="635.5" y2="400" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="635.5" y="420" text-anchor="middle" font-size="11" fill="#475569">2015</text>
+  <line x1="697.7" y1="70" x2="697.7" y2="400" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="697.7" y="420" text-anchor="middle" font-size="11" fill="#475569">2017</text>
+  <line x1="760.0" y1="70" x2="760.0" y2="400" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="760.0" y="420" text-anchor="middle" font-size="11" fill="#475569">2019</text>
+  <text x="22" y="235.0" text-anchor="middle" transform="rotate(-90 22 235.0)" font-size="12" font-weight="600" fill="#334155">Median Yield (t/ha)</text>
+  <polyline fill="none" stroke="#eab308" stroke-width="2.5" points="75.0,232.0 106.1,227.4 137.3,220.9 168.4,233.5 199.5,228.6 230.7,241.1 261.8,231.4 293.0,235.8 324.1,246.1 355.2,224.6 386.4,220.8 417.5,226.4 448.6,220.9 479.8,211.6 510.9,184.9 542.0,167.8 573.2,184.8 604.3,210.1 635.5,190.8 666.6,164.3 697.7,155.5 728.9,157.9 760.0,155.9"/>
+  <line x1="778" y1="90" x2="798" y2="90" stroke="#eab308" stroke-width="3"/>
+  <text x="804" y="94" font-size="12" font-weight="600" fill="#1e293b">Wheat</text>
+  <polyline fill="none" stroke="#22c55e" stroke-width="2.5" points="75.0,246.8 106.1,238.0 137.3,228.1 168.4,238.4 199.5,222.8 230.7,243.6 261.8,229.8 293.0,242.9 324.1,233.3 355.2,233.0 386.4,223.2 417.5,225.1 448.6,227.1 479.8,208.7 510.9,201.8 542.0,191.0 573.2,188.7 604.3,187.3 635.5,192.6 666.6,171.6 697.7,168.3 728.9,164.6 760.0,151.9"/>
+  <line x1="778" y1="114" x2="798" y2="114" stroke="#22c55e" stroke-width="3"/>
+  <text x="804" y="118" font-size="12" font-weight="600" fill="#1e293b">Rice</text>
+  <polyline fill="none" stroke="#3b82f6" stroke-width="2.5" points="75.0,251.1 106.1,268.0 137.3,255.5 168.4,247.1 199.5,235.0 230.7,261.9 261.8,238.9 293.0,234.2 324.1,246.9 355.2,246.8 386.4,239.1 417.5,240.9 448.6,253.9 479.8,215.5 510.9,211.4 542.0,210.3 573.2,187.0 604.3,195.7 635.5,205.1 666.6,191.0 697.7,164.9 728.9,177.3 760.0,164.3"/>
+  <line x1="778" y1="138" x2="798" y2="138" stroke="#3b82f6" stroke-width="3"/>
+  <text x="804" y="142" font-size="12" font-weight="600" fill="#1e293b">Maize</text>
+  <polyline fill="none" stroke="#ef4444" stroke-width="2.5" points="75.0,305.7 106.1,305.7 137.3,303.4 168.4,305.7 199.5,301.0 230.7,317.5 261.8,302.7 293.0,305.7 324.1,298.9 355.2,305.7 386.4,301.6 417.5,300.1 448.6,305.7 479.8,288.3 510.9,283.3 542.0,287.2 573.2,277.7 604.3,277.1 635.5,289.9 666.6,268.2 697.7,266.1 728.9,271.1 760.0,254.5"/>
+  <line x1="778" y1="162" x2="798" y2="162" stroke="#ef4444" stroke-width="3"/>
+  <text x="804" y="166" font-size="12" font-weight="600" fill="#1e293b">Groundnut</text>
+</svg>

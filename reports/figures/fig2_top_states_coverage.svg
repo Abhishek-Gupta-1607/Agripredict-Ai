@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background:#ffffff;">
+  <rect width="900" height="520" fill="#ffffff"/>
+  <text x="450.0" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">Top 15 States by Record Count (crop_production.csv)</text>
+  <text x="450.0" y="52" text-anchor="middle" font-size="12" fill="#64748b">Green: Valid Production | Red: Missing Production (note: Haryana has 1,374 missing Production rows)</text>
+  <line x1="180.0" y1="70" x2="180.0" y2="465" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="180.0" y="483" text-anchor="middle" font-size="11" fill="#475569">0k</text>
+  <line x1="312.0" y1="70" x2="312.0" y2="465" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="312.0" y="483" text-anchor="middle" font-size="11" fill="#475569">10k</text>
+  <line x1="443.9" y1="70" x2="443.9" y2="465" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="443.9" y="483" text-anchor="middle" font-size="11" fill="#475569">20k</text>
+  <line x1="575.9" y1="70" x2="575.9" y2="465" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="575.9" y="483" text-anchor="middle" font-size="11" fill="#475569">30k</text>
+  <line x1="707.8" y1="70" x2="707.8" y2="465" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="707.8" y="483" text-anchor="middle" font-size="11" fill="#475569">40k</text>
+  <text x="170" y="86.8" text-anchor="end" font-size="11.5" fill="#1e293b">Uttar Pradesh</text>
+  <rect x="180" y="74.0" width="589.0" height="18.3" rx="2" fill="#0ea5e9"/>
+  <rect x="769.0" y="74.0" width="2.0" height="18.3" fill="#ef4444"/>
+  <text x="776.9" y="86.8" font-size="10.5" fill="#334155">44,781</text>
+  <text x="170" y="113.2" text-anchor="end" font-size="11.5" fill="#1e293b">Madhya Pradesh</text>
+  <rect x="180" y="100.3" width="388.7" height="18.3" rx="2" fill="#0ea5e9"/>
+  <rect x="568.7" y="100.3" width="6.0" height="18.3" fill="#ef4444"/>
+  <text x="580.6" y="113.2" font-size="10.5" fill="#334155">29,906</text>
+  <text x="170" y="139.5" text-anchor="end" font-size="11.5" fill="#1e293b">Karnataka</text>
+  <rect x="180" y="126.7" width="360.5" height="18.3" rx="2" fill="#0ea5e9"/>
+  <rect x="540.5" y="126.7" width="2.3" height="18.3" fill="#ef4444"/>
+  <text x="548.8" y="139.5" font-size="10.5" fill="#334155">27,493</text>
+  <text x="170" y="165.8" text-anchor="end" font-size="11.5" fill="#1e293b">Bihar</text>
+  <rect x="180" y="153.0" width="325.7" height="18.3" rx="2" fill="#0ea5e9"/>
+  <text x="511.9" y="165.8" font-size="10.5" fill="#334155">24,697</text>
+  <text x="170" y="192.2" text-anchor="end" font-size="11.5" fill="#1e293b">Rajasthan</text>
+  <rect x="180" y="179.3" width="260.5" height="18.3" rx="2" fill="#0ea5e9"/>
+  <rect x="440.5" y="179.3" width="8.2" height="18.3" fill="#ef4444"/>
+  <text x="454.7" y="192.2" font-size="10.5" fill="#334155">20,363</text>
+  <text x="170" y="218.5" text-anchor="end" font-size="11.5" fill="#1e293b">Tamil Nadu</text>
+  <rect x="180" y="205.7" width="238.2" height="18.3" rx="2" fill="#0ea5e9"/>
+  <rect x="418.2" y="205.7" width="6.3" height="18.3" fill="#ef4444"/>
+  <text x="430.4" y="218.5" font-size="10.5" fill="#334155">18,525</text>
+  <text x="170" y="244.8" text-anchor="end" font-size="11.5" fill="#1e293b">Assam</text>
+  <rect x="180" y="232.0" width="239.9" height="18.3" rx="2" fill="#0ea5e9"/>
+  <text x="426.0" y="244.8" font-size="10.5" fill="#334155">18,186</text>
+  <text x="170" y="271.2" text-anchor="end" font-size="11.5" fill="#1e293b">Maharashtra</text>
+  <rect x="180" y="258.3" width="232.4" height="18.3" rx="2" fill="#0ea5e9"/>
+  <rect x="412.4" y="258.3" width="4.1" height="18.3" fill="#ef4444"/>
+  <text x="422.5" y="271.2" font-size="10.5" fill="#334155">17,922</text>
+  <text x="170" y="297.5" text-anchor="end" font-size="11.5" fill="#1e293b">Andhra Pradesh</text>
+  <rect x="180" y="284.7" width="213.3" height="18.3" rx="2" fill="#0ea5e9"/>
+  <rect x="393.3" y="284.7" width="2.7" height="18.3" fill="#ef4444"/>
+  <text x="401.9" y="297.5" font-size="10.5" fill="#334155">16,363</text>
+  <text x="170" y="323.8" text-anchor="end" font-size="11.5" fill="#1e293b">Odisha</text>
+  <rect x="180" y="311.0" width="212.5" height="18.3" rx="2" fill="#0ea5e9"/>
+  <rect x="392.5" y="311.0" width="2.0" height="18.3" fill="#ef4444"/>
+  <text x="399.1" y="323.8" font-size="10.5" fill="#334155">16,153</text>
+  <text x="170" y="350.2" text-anchor="end" font-size="11.5" fill="#1e293b">Chhattisgarh</text>
+  <rect x="180" y="337.3" width="194.4" height="18.3" rx="2" fill="#0ea5e9"/>
+  <rect x="374.4" y="337.3" width="7.3" height="18.3" fill="#ef4444"/>
+  <text x="387.7" y="350.2" font-size="10.5" fill="#334155">15,285</text>
+  <text x="170" y="376.5" text-anchor="end" font-size="11.5" fill="#1e293b">Gujarat</text>
+  <rect x="180" y="363.7" width="184.3" height="18.3" rx="2" fill="#0ea5e9"/>
+  <rect x="364.3" y="363.7" width="2.0" height="18.3" fill="#ef4444"/>
+  <text x="371.4" y="376.5" font-size="10.5" fill="#334155">14,053</text>
+  <text x="170" y="402.8" text-anchor="end" font-size="11.5" fill="#1e293b">West Bengal</text>
+  <rect x="180" y="390.0" width="166.0" height="18.3" rx="2" fill="#0ea5e9"/>
+  <text x="352.2" y="402.8" font-size="10.5" fill="#334155">12,596</text>
+  <text x="170" y="429.2" text-anchor="end" font-size="11.5" fill="#1e293b">Haryana</text>
+  <rect x="180" y="416.3" width="91.5" height="18.3" rx="2" fill="#0ea5e9"/>
+  <rect x="271.5" y="416.3" width="18.1" height="18.3" fill="#ef4444"/>
+  <text x="295.6" y="429.2" font-size="10.5" fill="#334155">8,305</text>
+  <text x="170" y="455.5" text-anchor="end" font-size="11.5" fill="#1e293b">Uttarakhand</text>
+  <rect x="180" y="442.7" width="87.5" height="18.3" rx="2" fill="#0ea5e9"/>
+  <rect x="267.5" y="442.7" width="2.0" height="18.3" fill="#ef4444"/>
+  <text x="274.4" y="455.5" font-size="10.5" fill="#334155">6,702</text>
+</svg>
