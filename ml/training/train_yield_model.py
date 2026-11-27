@@ -73,14 +73,14 @@ def _get_candidate_specs() -> List[Tuple[str, Any, Dict[str, List[Any]]]]:
         (
             "RandomForest",
             RandomForestRegressor(
-                n_estimators=80, n_jobs=-1, random_state=RANDOM_STATE
+                n_estimators=60, max_features=0.5, n_jobs=-1, random_state=RANDOM_STATE
             ),
-            {"max_depth": [14, 20], "min_samples_leaf": [5, 15]},
+            {"max_depth": [12, 16], "min_samples_leaf": [10]},
         ),
         (
             "GradientBoosting",
             GradientBoostingRegressor(
-                n_estimators=100, subsample=0.8, random_state=RANDOM_STATE
+                n_estimators=80, subsample=0.8, max_features=0.5, random_state=RANDOM_STATE
             ),
             {"learning_rate": [0.05, 0.1], "max_depth": [4]},
         ),
@@ -280,7 +280,7 @@ def train_and_evaluate_yield_models() -> Dict[str, Any]:
                 param_grid=param_grid,
                 cv=tscv,
                 scoring="neg_root_mean_squared_error",
-                n_jobs=-1,
+                n_jobs=1,  # Avoid nested OpenMP fork contention on macOS
                 refit=True,
             )
             search.fit(X_train, y_train)

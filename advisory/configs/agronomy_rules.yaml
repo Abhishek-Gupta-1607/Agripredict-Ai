@@ -1,0 +1,340 @@
+version: "1.0.0"
+description: >
+  Configurable agronomy rules for AgriPredict AI.
+  Safety principles:
+  - Do not invent universal NPK thresholds or fertilizer quantities.
+  - Do not recommend lime/gypsum solely from pH without buffer-pH / EC / soil profile checks.
+  - Do not output unverified chemical pesticide dosages.
+
+rules:
+  # =========================================================================
+  # 1. SOIL ASSESSMENT & NPK / pH SAFETY RULES
+  # =========================================================================
+  - rule_id: SOIL_MISSING_TEST_001
+    category: soil_assessment
+    severity: warning
+    crop: All
+    region: All
+    season: All
+    growth_stage: All
+    conditions:
+      missing_soil_test: true
+    recommendation: >
+      No laboratory soil test values (NPK or pH) were provided. Do not apply blanket
+      fertilizer quantities; collect a representative composite soil sample and obtain
+      a Soil Health Card or PAU/KVK laboratory test before finalizing basal N, P, and K doses.
+    source_institution_or_document: "PAU Package of Practices Rabi 2025-26, Soil Test Based Fertilizer Application (pp. 106-109)"
+    applicability_limitations: "Applies universally before basal fertilizer application; exact lab calibration depends on state soil laboratory standards."
+    expert_review_status: "verified_from_pau_package"
+
+  - rule_id: SOIL_PH_ACIDIC_002
+    category: soil_assessment
+    severity: warning
+    crop: All
+    region: All
+    season: All
+    growth_stage: All
+    conditions:
+      ph_lt: 5.5
+    recommendation: >
+      Soil pH is strongly acidic (< 5.5), which can limit phosphorus availability and root
+      growth. Do NOT apply agricultural lime based on pH alone; confirm soil texture,
+      exchangeable acidity, and buffer pH through a soil testing laboratory first.
+    source_institution_or_document: "General Soil Science & Indian Soil Health Card Safeguards (Buffer-pH Requirement Principle)"
+    applicability_limitations: "Requires laboratory lime-requirement (buffer pH) test before determining any amendment rate."
+    expert_review_status: "needs_local_agronomist_review"
+
+  - rule_id: SOIL_PH_ALKALINE_003
+    category: soil_assessment
+    severity: warning
+    crop: All
+    region: All
+    season: All
+    growth_stage: All
+    conditions:
+      ph_gt: 8.5
+    recommendation: >
+      Soil pH is strongly alkaline (> 8.5, possible sodic/kallar risk). Do NOT apply
+      gypsum based solely on pH; collect depth-wise soil profile samples (0-6, 6-12,
+      12-24, 24-36 inches) to measure Electrical Conductivity (EC), Exchangeable Sodium
+      Percentage (ESP), and Gypsum Requirement at a soil testing lab.
+    source_institution_or_document: "PAU Package of Practices Rabi 2025-26, Kallar Reclamation Sampling (p. 109)"
+    applicability_limitations: "Sampling protocol grounded in PAU Rabi 2025-26; reclamation quantities require laboratory EC/GR analysis."
+    expert_review_status: "verified_from_pau_package"
+
+  - rule_id: SOIL_NPK_N_LOW_004
+    category: fertilizer_guidance
+    severity: info
+    crop: All
+    region: All
+    season: All
+    growth_stage: All
+    conditions:
+      soil_n_status: "low"
+    recommendation: >
+      Soil test indicates LOW nitrogen status. Apply nitrogen in split doses aligned with
+      crop irrigation/growth stages rather than a single heavy basal application, and check
+      the retrieved PAU/SAU crop package for crop-specific split adjustments (or PAU Leaf Colour Chart).
+    source_institution_or_document: "PAU Package of Practices Rabi 2025-26, Soil Test Based Fertilizer Application (pp. 106-107)"
+    applicability_limitations: "Exact kg/acre dose varies by crop, variety, organic carbon, and preceding crop."
+    expert_review_status: "verified_from_pau_package"
+
+  - rule_id: SOIL_NPK_P_LOW_005
+    category: fertilizer_guidance
+    severity: info
+    crop: All
+    region: All
+    season: All
+    growth_stage: All
+    conditions:
+      soil_p_status: "low"
+    recommendation: >
+      Soil test indicates LOW available phosphorus (< 5 kg/acre P in PAU classification).
+      PAU soil-test guidelines advise drilling phosphorus near the root zone at sowing and
+      adjusting the medium-fertility crop dose (+25% for low P soils) based on soil organic carbon.
+    source_institution_or_document: "PAU Package of Practices Rabi 2025-26, Table 2 Phosphorus Recommendations (p. 107)"
+    applicability_limitations: "Quantification depends on crop-specific baseline dose and soil organic carbon %."
+    expert_review_status: "verified_from_pau_package"
+
+  - rule_id: SOIL_NPK_K_LOW_006
+    category: fertilizer_guidance
+    severity: info
+    crop: All
+    region: All
+    season: All
+    growth_stage: All
+    conditions:
+      soil_k_status: "low"
+    recommendation: >
+      Soil test indicates DEFICIENT potassium (< 55 kg K2O/acre in PAU classification).
+      Apply recommended MOP/potassium at sowing only in K-deficient soils; omit potassium
+      if soil test shows sufficient (> 55 kg K2O/acre) reserves.
+    source_institution_or_document: "PAU Package of Practices Rabi 2025-26, Potassium Section (p. 108)"
+    applicability_limitations: "PAU threshold applies primarily to Punjab alluvial soils; check local SAU norms outside Punjab."
+    expert_review_status: "verified_from_pau_package"
+
+  # =========================================================================
+  # 2. CROP SUITABILITY & SEASONAL ALIGNMENT RULES
+  # =========================================================================
+  - rule_id: SUIT_WHEAT_RABI_007
+    category: crop_suitability
+    severity: info
+    crop: Wheat
+    region: Punjab
+    season: Rabi
+    growth_stage: All
+    conditions: {}
+    recommendation: >
+      Wheat is agronomically well-suited for the Rabi season in Punjab under irrigated
+      conditions. Ensure timely sowing window and paddy-straw management compatibility
+      (Happy Seeder / Super Seeder) where Wheat follows Rice.
+    source_institution_or_document: "PAU Package of Practices Rabi 2025-26, Wheat & Appendix VIII (pp. 1, 171)"
+    applicability_limitations: "Valid for Punjab plains; rainfed or late-sown fields require adjusted sowing rate and varieties."
+    expert_review_status: "verified_from_pau_package"
+
+  - rule_id: SUIT_WHEAT_NON_RABI_008
+    category: crop_suitability
+    severity: warning
+    crop: Wheat
+    region: All
+    season: Kharif
+    growth_stage: All
+    conditions: {}
+    recommendation: >
+      Wheat is a cool-season Rabi crop and is NOT agronomically suitable for Kharif
+      monsoon sowing in Indian plains due to heat and excess moisture stress.
+    source_institution_or_document: "PAU Package of Practices Rabi 2025-26, Wheat (p. 1)"
+    applicability_limitations: "Applies to Indian plains; high-altitude temperate hills may have modified calendars."
+    expert_review_status: "verified_from_pau_package"
+
+  - rule_id: SUIT_RICE_WATER_009
+    category: crop_suitability
+    severity: info
+    crop: Rice
+    region: Punjab
+    season: Kharif
+    growth_stage: All
+    conditions: {}
+    recommendation: >
+      For Kharif Rice in Punjab, follow recommended nursery window (20 May - 20 June)
+      and prefer water-efficient medium-duration PR varieties (e.g., PR 126, PR 131, PR 133)
+      instead of long-duration water-intensive Pusa 44 varieties.
+    source_institution_or_document: "PAU Package of Practices Kharif 2026, Rice (pp. 1-4)"
+    applicability_limitations: "Specific to Punjab groundwater conservation norms and PAU-recommended varieties."
+    expert_review_status: "verified_from_pau_package"
+
+  # =========================================================================
+  # 3. CROP GROWTH STAGE & IRRIGATION GUIDANCE RULES
+  # =========================================================================
+  - rule_id: STAGE_WHEAT_CRI_IRRIGATION_010
+    category: irrigation_requirements
+    severity: info
+    crop: Wheat
+    region: All
+    season: Rabi
+    growth_stage: ["Crown Root Initiation", "Vegetative", "All"]
+    conditions: {}
+    recommendation: >
+      For Wheat irrigation efficiency, divide fields into 8 plots (kiaras) per acre in
+      heavy soils (16 in light soils). Apply first irrigation at Crown Root Initiation
+      (around 21-28 days after sowing) and coordinate first split urea application accordingly;
+      avoid broadcasting urea into standing stagnant water.
+    source_institution_or_document: "PAU Package of Practices Rabi 2025-26, Wheat Fertilizer & Irrigation (pp. 10, 16)"
+    applicability_limitations: "Exact irrigation interval varies with soil texture, winter rainfall, and sowing date."
+    expert_review_status: "verified_from_pau_package"
+
+  - rule_id: STAGE_WHEAT_TILLERING_LCC_011
+    category: crop_growth_stages
+    severity: info
+    crop: Wheat
+    region: Punjab
+    season: Rabi
+    growth_stage: ["Vegetative", "Tillering", "Flowering"]
+    conditions: {}
+    recommendation: >
+      Before the second top-dress nitrogen split (~50-55 days after sowing), use the
+      PAU Leaf Colour Chart (PAU-LCC) or optical sensor to match nitrogen need instead of
+      over-applying urea. If water stagnates near second irrigation, use foliar urea spray
+      as per PAU guidance rather than soil broadcasting.
+    source_institution_or_document: "PAU Package of Practices Rabi 2025-26, Need-Based N with PAU-LCC (p. 10)"
+    applicability_limitations: "Requires PAU-LCC reference chart under daylight conditions."
+    expert_review_status: "verified_from_pau_package"
+
+  - rule_id: IRRIG_RICE_DSR_012
+    category: irrigation_requirements
+    severity: info
+    crop: Rice
+    region: Punjab
+    season: Kharif
+    growth_stage: All
+    conditions: {}
+    recommendation: >
+      Avoid continuous deep ponding throughout the Rice season after establishment; use
+      tensiometer-guided or intermittent irrigation (and consider Direct Seeded Rice on
+      medium-to-heavy soils) to conserve groundwater without yield penalty.
+    source_institution_or_document: "PAU Package of Practices Kharif 2026, Rice & DSR (pp. 1-27)"
+    applicability_limitations: "Direct Seeded Rice (DSR) is not advised on very light sandy soils prone to iron deficiency."
+    expert_review_status: "verified_from_pau_package"
+
+  - rule_id: STAGE_GENERAL_FLOWERING_013
+    category: crop_growth_stages
+    severity: info
+    crop: All
+    region: All
+    season: All
+    growth_stage: ["Flowering", "Grain Filling"]
+    conditions: {}
+    recommendation: >
+      Flowering and grain-filling/pod-development are moisture-critical stages across cereals,
+      pulses, and oilseeds. Prioritize supplemental irrigation if dry spells occur and avoid
+      late heavy nitrogen top-dressing that promotes lodging or pest susceptibility.
+    source_institution_or_document: "General Agronomy & Crop Physiology Stage-Sensitivity Guidelines"
+    applicability_limitations: "Drain excess water immediately if heavy rain occurs during flowering in pulses/cotton/maize."
+    expert_review_status: "needs_local_agronomist_review"
+
+  # =========================================================================
+  # 4. WEATHER RISK ALERT RULES
+  # =========================================================================
+  - rule_id: WX_HEAT_STRESS_WHEAT_014
+    category: weather_risks
+    severity: high
+    crop: Wheat
+    region: All
+    season: Rabi
+    growth_stage: All
+    conditions:
+      temp_max_gte: 35.0
+    recommendation: >
+      HIGH HEAT STRESS ALERT for Wheat (Tmax >= 35°C): Terminal heat during grain filling
+      accelerates maturity and reduces grain weight. Provide light supplemental irrigation
+      during evening/cool hours if soil moisture is low; avoid waterlogging.
+    source_institution_or_document: "ICAR / PAU Terminal Heat Stress Advisory Principle for Rabi Wheat"
+    applicability_limitations: "Do not irrigate during high wind speeds to prevent lodging."
+    expert_review_status: "needs_local_agronomist_review"
+
+  - rule_id: WX_HEAT_STRESS_GENERAL_015
+    category: weather_risks
+    severity: high
+    crop: All
+    region: All
+    season: All
+    growth_stage: All
+    conditions:
+      temp_max_gte: 40.0
+    recommendation: >
+      EXTREME HEAT ALERT (Tmax >= 40°C): High evapotranspiration and pollen-sterility risk.
+      Schedule irrigation during early morning or late evening and postpone foliar chemical
+      sprays until ambient temperature cools.
+    source_institution_or_document: "IMD / Agromet Heat-Wave Agricultural Advisory Thresholds"
+    applicability_limitations: "Check crop-specific soil moisture before irrigating."
+    expert_review_status: "needs_local_agronomist_review"
+
+  - rule_id: WX_HEAVY_RAIN_016
+    category: weather_risks
+    severity: high
+    crop: All
+    region: All
+    season: All
+    growth_stage: All
+    conditions:
+      rainfall_24h_gte: 50.0
+    recommendation: >
+      HEAVY RAINFALL ALERT (>= 50 mm in 24h): Clear field drainage channels immediately
+      (especially in Maize, Cotton, Soybean, Groundnut, and Pulses which are sensitive to
+      waterlogging) and delay fertilizer top-dressing or pesticide spraying until rain stops.
+    source_institution_or_document: "IMD Heavy Rainfall Agromet Threshold & PAU Drainage Guidance"
+    applicability_limitations: "Action assumes field slope allows surface drainage."
+    expert_review_status: "needs_local_agronomist_review"
+
+  - rule_id: WX_FROST_RISK_017
+    category: weather_risks
+    severity: high
+    crop: All
+    region: All
+    season: ["Rabi", "Winter"]
+    growth_stage: All
+    conditions:
+      temp_min_lte: 2.0
+    recommendation: >
+      FROST / COLD WAVE ALERT (Tmin <= 2°C): High risk of frost injury to Mustard,
+      Chickpea, Pigeon Pea, and young Rabi crops. Apply a light protective irrigation
+      before cold nights when forecast permits to moderate soil heat loss.
+    source_institution_or_document: "PAU Rabi Frost Protection Guidance & IMD Cold Wave Advisory"
+    applicability_limitations: "Effective primarily for radiation frost under clear calm winter nights."
+    expert_review_status: "needs_local_agronomist_review"
+
+  - rule_id: WX_DROUGHT_DRY_SPELL_018
+    category: weather_risks
+    severity: warning
+    crop: All
+    region: All
+    season: All
+    growth_stage: All
+    conditions:
+      rainfall_7d_lte: 2.0
+      temp_max_gte: 32.0
+    recommendation: >
+      DRY SPELL / MOISTURE DEFICIT RISK (<= 2 mm rain in 7 days with warm temperatures):
+      Inspect root-zone moisture and prioritize life-saving irrigation at critical stages
+      or apply organic mulch to conserve soil moisture.
+    source_institution_or_document: "Agromet Dry-Spell Contingency Principle"
+    applicability_limitations: "Does not apply if recent canal/tubewell irrigation already replenished root zone."
+    expert_review_status: "needs_local_agronomist_review"
+
+  - rule_id: WX_HIGH_HUMIDITY_DISEASE_019
+    category: weather_risks
+    severity: warning
+    crop: All
+    region: All
+    season: All
+    growth_stage: All
+    conditions:
+      humidity_gte: 85.0
+    recommendation: >
+      HIGH HUMIDITY ALERT (>= 85% RH): Prolonged high humidity increases fungal/bacterial
+      blight and rust risk. Scout crop leaves closely for early symptoms and consult local
+      PAU/KVK guidelines before choosing any approved crop protection measure (no unverified
+      pesticide dosages are prescribed automatically).
+    source_institution_or_document: "AgriPredict Safety Policy & Integrated Pest Management Principles"
+    applicability_limitations: "Visual scouting or specialist diagnosis required before any chemical spray."
+    expert_review_status: "needs_local_agronomist_review"

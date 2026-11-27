@@ -1,0 +1,5 @@
+{
+  "chunk_count": 1612,
+  "dimension": 256,
+  "embedder": "tfidf_svd_256"
+}

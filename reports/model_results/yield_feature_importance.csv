@@ -1,0 +1,1077 @@
+feature,importance
+num__hist_district_crop_season_mean,0.5104278922080994
+cat__crop_Sugarcane,0.08025515079498291
+num__hist_rolling_3yr_yield,0.059661176055669785
+num__prev_year_yield,0.03517581522464752
+num__hist_state_crop_season_mean,0.024163473397493362
+cat__crop_season_Sugarcane__Whole Year,0.020244410261511803
+cat__state_Tamil Nadu,0.01888427510857582
+cat__crop_season_Sugarcane__Kharif,0.015779441222548485
+cat__state_crop_Uttar Pradesh__Sugarcane,0.01324189268052578
+cat__state_Haryana,0.010767805390059948
+cat__state_Karnataka,0.007093189284205437
+cat__state_Chhattisgarh,0.006563956383615732
+cat__state_crop_Tamil Nadu__Sugarcane,0.0065123094245791435
+cat__state_Madhya Pradesh,0.006172677967697382
+cat__state_crop_Maharashtra__Sugarcane,0.0059066168032586575
+cat__state_Andhra Pradesh,0.005870235152542591
+cat__state_crop_Madhya Pradesh__Sugarcane,0.005730480421334505
+cat__state_Meghalaya,0.005198793951421976
+cat__state_Himachal Pradesh,0.004815472289919853
+cat__district_Pathanamthitta,0.004757146816700697
+cat__state_Jammu And Kashmir,0.004672720562666655
+num__years_since_1997,0.0044737085700035095
+cat__state_Maharashtra,0.004337391350418329
+cat__state_Kerala,0.0037795507814735174
+num__start_year,0.003689813893288374
+cat__state_crop_Andhra Pradesh__Sugarcane,0.0035943067632615566
+cat__state_Mizoram,0.0034342571161687374
+cat__state_crop_Karnataka__Sugarcane,0.0033554011024534702
+cat__district_Thrissur,0.003306522499769926
+cat__state_West Bengal,0.003267070045694709
+cat__district_Pondicherry,0.0031568314880132675
+cat__state_Puducherry,0.003099748631939292
+cat__state_crop_Haryana__Sugarcane,0.0028002934996038675
+cat__district_Kannur,0.002667780499905348
+cat__state_Rajasthan,0.0025431152898818254
+cat__district_Gurgaon,0.0024714490864425898
+cat__season_Whole Year,0.00245946878567338
+cat__state_Nagaland,0.0024507292546331882
+num__hist_years_observed,0.0024466870818287134
+cat__district_Medinipur West,0.0024181799963116646
+cat__state_Assam,0.002338927937671542
+cat__crop_season_Sugarcane__Winter,0.002316390397027135
+cat__district_Sawai Madhopur,0.0022979569621384144
+cat__state_Arunachal Pradesh,0.0022932770662009716
+cat__state_crop_Gujarat__Sugarcane,0.0021647692192345858
+cat__state_Gujarat,0.0021386814769357443
+cat__district_Namakkal,0.0019763184245675802
+num__has_prev_year_yield,0.0019717304967343807
+num__log_area_hectares,0.0019455942092463374
+cat__district_Kanchipuram,0.0019089365378022194
+num__hist_district_crop_season_std,0.0018976154970005155
+num__hist_crop_mean,0.0018397170351818204
+cat__state_crop_West Bengal__Sugarcane,0.001803715480491519
+cat__district_Ernakulam,0.00158956297673285
+cat__district_Hooghly,0.0015784198185428977
+cat__state_crop_Telangana__Sugarcane,0.0015368021558970213
+cat__state_Bihar,0.0015322655672207475
+cat__state_crop_Mizoram__Sugarcane,0.0015097871655598283
+num__area_hectares,0.00150671333540231
+cat__district_Aurangabad,0.0014814623864367604
+cat__district_Arwal,0.001481009996496141
+cat__district_Wayanad,0.0014678311999887228
+cat__state_crop_Chhattisgarh__Sugarcane,0.0014637106796726584
+cat__district_Bankura,0.0014596632681787014
+cat__district_Karimnagar,0.001381043577566743
+cat__state_crop_Odisha__Sugarcane,0.0013628016458824277
+cat__district_Davangere,0.0013344442704692483
+cat__state_crop_Jammu And Kashmir__Sugarcane,0.0012387571623548865
+cat__district_Jehanabad,0.0012314919149503112
+num__area_vs_hist_district_ratio,0.0011668882798403502
+cat__district_Purbi Champaran,0.0011662186589092016
+cat__district_Purulia,0.001149143441580236
+cat__state_Punjab,0.0011295059230178595
+cat__district_Theni,0.0010915142484009266
+cat__district_Vellore,0.001091299462132156
+cat__state_crop_Meghalaya__Sugarcane,0.0010850551771000028
+cat__state_crop_Rajasthan__Sugarcane,0.0010690682101994753
+cat__district_Nawada,0.0010399632155895233
+cat__state_crop_Kerala__Sugarcane,0.001023392309434712
+cat__district_Karauli,0.0010072320001199841
+cat__state_crop_Punjab__Sugarcane,0.0009477678686380386
+cat__state_crop_Himachal Pradesh__Sugarcane,0.0009396217647008598
+cat__district_Garhwa,0.0009349698666483164
+cat__state_crop_Arunachal Pradesh__Sugarcane,0.0009201019420288503
+num__hist_district_vs_state_ratio,0.0008701292099431157
+cat__state_crop_Puducherry__Sugarcane,0.0008679490420036018
+cat__district_Kheda,0.0008499071700498462
+cat__district_Thanjavur,0.0008155439281836152
+cat__district_Krishnagiri,0.0007856071460992098
+cat__district_Tiruvannamalai,0.0007435822044499218
+cat__district_Kasaragod,0.0006889956421218812
+cat__state_crop_Nagaland__Sugarcane,0.000659421959426254
+cat__crop_season_Sugarcane__Rabi,0.0006460513104684651
+cat__district_Erode,0.0006398535333573818
+cat__district_Jhansi,0.0005569211207330227
+cat__district_Dharwad,0.0005387775017879903
+cat__district_Dimapur,0.0005351409199647605
+cat__state_crop_Andaman And Nicobar Islands__Sugarcane,0.000529372482560575
+cat__state_crop_Jharkhand__Sugarcane,0.0005267934175208211
+cat__district_Birbhum,0.0005042988923378289
+cat__district_Uttar Kannad,0.0004980965168215334
+cat__district_Sundargarh,0.0004942290252074599
+cat__district_Bikaner,0.0004929674905724823
+cat__district_Perambalur,0.0004688580520451069
+cat__district_Lohardaga,0.0004421235644258559
+cat__district_Simdega,0.0004187328740954399
+cat__district_Gulbarga,0.0004081714141648263
+cat__district_Bellary,0.000397393450839445
+cat__district_Visakhapatanam,0.00039062934229150414
+cat__state_crop_Assam__Sugarcane,0.00038671333459205925
+cat__district_Bidar,0.0003859256685245782
+cat__state_crop_Manipur__Sugarcane,0.0003707352152559906
+cat__state_crop_Delhi__Sugarcane,0.00034146461985073984
+cat__district_Dindigul,0.0003364951116964221
+cat__district_Kamrup,0.0003247700515203178
+cat__district_Vizianagaram,0.0003206268884241581
+cat__state_crop_Bihar__Sugarcane,0.000319202576065436
+cat__district_Andaman And Nicobar Islands,0.000313403841573745
+cat__district_Nizamabad,0.00030498040723614395
+cat__district_Latur,0.0002852300531230867
+cat__district_Ratlam,0.0002743645163718611
+cat__district_Sheopur,0.0002684784703887999
+cat__district_East Siang,0.0002668191445991397
+cat__state_crop_Tamil Nadu__Maize,0.00025203597033396363
+cat__district_Nalgonda,0.0002406903076916933
+cat__district_Krishna,0.00023255505948327482
+cat__district_Hailakandi,0.00022405930212698877
+cat__district_Lower Subansiri,0.00018319681112188846
+cat__district_Neemuch,0.00018041330622509122
+cat__district_Puri,0.00016392007819376886
+cat__district_Tarn Taran,0.00016143146785907447
+cat__district_Upper Subansiri,0.00015397300012409687
+cat__district_Kendujhar,0.00014529212785419077
+cat__district_Banswara,0.00013530677824746817
+cat__district_Ghazipur,0.00012492985115386546
+cat__district_Muktsar,0.00011670969979604706
+cat__district_Rangareddi,0.00011426029959693551
+cat__district_West Siang,0.00010888741962844506
+cat__district_Mandsaur,0.00010510535503271967
+cat__season_Kharif,9.444560419069603e-05
+cat__district_Balaghat,8.645281923236325e-05
+cat__district_Bharuch,6.934805423952639e-05
+cat__district_Nawanshahr,6.445046165026724e-05
+cat__district_Purba Bardhaman,5.864279228262603e-05
+cat__crop_Maize,5.560169665841386e-05
+cat__district_Balrampur,5.5044547480065376e-05
+cat__district_Mahbubnagar,4.3427182390587404e-05
+cat__district_Ahmadabad,3.5428896808298305e-05
+cat__district_Una,2.6278836230630986e-05
+cat__district_South Andamans,2.1247951735858805e-05
+cat__district_Jammu,1.922937917697709e-05
+cat__district_West Khasi Hills,4.41828660768806e-07
+cat__crop_season_Mustard__Winter,0.0
+cat__crop_season_Pigeon Pea__Autumn,0.0
+cat__crop_season_Mustard__Whole Year,0.0
+cat__crop_season_Pigeon Pea__Kharif,0.0
+cat__crop_season_Pigeon Pea__Rabi,0.0
+cat__district_Tiruppur,0.0
+cat__crop_season_Pigeon Pea__Summer,0.0
+cat__district_Shivpuri,0.0
+cat__district_Sultanpur,0.0
+cat__crop_season_Pigeon Pea__Whole Year,0.0
+cat__crop_season_Pigeon Pea__Winter,0.0
+cat__crop_season_Rice__Autumn,0.0
+cat__crop_season_Rice__Kharif,0.0
+cat__district_Shimoga,0.0
+cat__crop_season_Rice__Rabi,0.0
+cat__crop_season_Rice__Summer,0.0
+cat__crop_season_Rice__Whole Year,0.0
+cat__district_Supaul,0.0
+cat__district_Sonitpur,0.0
+cat__district_Surajpur,0.0
+cat__crop_season_Maize__Autumn,0.0
+cat__crop_season_Groundnut__Autumn,0.0
+cat__district_Siang,0.0
+cat__district_Surendranagar,0.0
+cat__crop_season_Groundnut__Kharif,0.0
+cat__crop_season_Groundnut__Rabi,0.0
+cat__district_Surat,0.0
+cat__crop_season_Groundnut__Summer,0.0
+cat__crop_season_Groundnut__Whole Year,0.0
+cat__crop_season_Groundnut__Winter,0.0
+cat__crop_season_Maize__Kharif,0.0
+cat__crop_season_Mustard__Summer,0.0
+cat__district_Shravasti,0.0
+cat__crop_season_Maize__Rabi,0.0
+cat__district_Shopian,0.0
+cat__crop_season_Maize__Summer,0.0
+cat__crop_season_Maize__Whole Year,0.0
+cat__crop_season_Maize__Winter,0.0
+cat__crop_season_Mustard__Kharif,0.0
+cat__crop_season_Soybean__Autumn,0.0
+cat__crop_season_Mustard__Rabi,0.0
+cat__crop_season_Rice__Winter,0.0
+cat__crop_season_Soybean__Whole Year,0.0
+cat__crop_season_Soybean__Kharif,0.0
+cat__district_South Goa,0.0
+cat__state_crop_Andhra Pradesh__Cotton,0.0
+cat__district_South Garo Hills,0.0
+cat__state_crop_Andhra Pradesh__Groundnut,0.0
+cat__state_crop_Andhra Pradesh__Maize,0.0
+cat__district_Shahjahanpur,0.0
+cat__district_Shahdol,0.0
+cat__state_crop_Andhra Pradesh__Mustard,0.0
+cat__state_crop_Andhra Pradesh__Pigeon Pea,0.0
+cat__state_crop_Andhra Pradesh__Rice,0.0
+cat__state_crop_Andhra Pradesh__Soybean,0.0
+cat__state_crop_Andhra Pradesh__Chickpea,0.0
+cat__district_Serchhip,0.0
+cat__district_Spsr Nellore,0.0
+cat__district_Sepahijala,0.0
+cat__state_crop_Andhra Pradesh__Wheat,0.0
+cat__state_crop_Arunachal Pradesh__Groundnut,0.0
+cat__state_crop_Arunachal Pradesh__Maize,0.0
+cat__state_crop_Arunachal Pradesh__Mustard,0.0
+cat__district_South West Khasi Hills,0.0
+cat__state_crop_Arunachal Pradesh__Rice,0.0
+cat__district_Shajapur,0.0
+cat__district_Srikakulam,0.0
+cat__crop_season_Soybean__Rabi,0.0
+cat__crop_season_Wheat__Kharif,0.0
+cat__crop_season_Cotton__Whole Year,0.0
+cat__crop_season_Soybean__Winter,0.0
+cat__crop_season_Sugarcane__Autumn,0.0
+cat__district_Shimla,0.0
+cat__district_Sukma,0.0
+cat__crop_season_Sugarcane__Summer,0.0
+cat__district_Sheohar,0.0
+cat__district_Sheikhpura,0.0
+cat__district_South District,0.0
+cat__district_Shamli,0.0
+cat__district_Srinagar,0.0
+cat__crop_season_Wheat__Rabi,0.0
+cat__crop_season_Wheat__Summer,0.0
+cat__crop_season_Wheat__Whole Year,0.0
+cat__crop_season_Wheat__Winter,0.0
+cat__state_crop_Andaman And Nicobar Islands__Groundnut,0.0
+cat__state_crop_Andaman And Nicobar Islands__Maize,0.0
+cat__state_crop_Andaman And Nicobar Islands__Mustard,0.0
+cat__state_crop_Andaman And Nicobar Islands__Pigeon Pea,0.0
+cat__state_crop_Andaman And Nicobar Islands__Rice,0.0
+cat__crop_season_Cotton__Winter,0.0
+cat__crop_season_Cotton__Kharif,0.0
+cat__crop_season_Cotton__Summer,0.0
+cat__district_Villupuram,0.0
+cat__district_Thiruvarur,0.0
+cat__district_Uttar Kashi,0.0
+cat__district_Vadodara,0.0
+cat__district_Vaishali,0.0
+cat__district_Valsad,0.0
+cat__district_Varanasi,0.0
+cat__district_Thiruvananthapuram,0.0
+cat__district_Sitapur,0.0
+cat__district_Vidisha,0.0
+cat__district_Virudhunagar,0.0
+cat__district_Thoothukudi,0.0
+cat__district_Thiruvallur,0.0
+cat__district_Solapur,0.0
+cat__district_Warangal,0.0
+cat__district_Wardha,0.0
+cat__district_Washim,0.0
+cat__district_Sitamarhi,0.0
+cat__district_Sirsa,0.0
+cat__district_West District,0.0
+cat__district_Sonbhadra,0.0
+cat__district_Sivaganga,0.0
+cat__district_Sivasagar,0.0
+cat__district_Surguja,0.0
+cat__district_Udhampur,0.0
+cat__district_Tiruchirappalli,0.0
+cat__district_Tirap,0.0
+cat__district_Tonk,0.0
+cat__district_Tuensang,0.0
+cat__district_Tinsukia,0.0
+cat__district_Tumkur,0.0
+cat__district_Udaipur,0.0
+cat__district_Udalguri,0.0
+cat__district_Udam Singh Nagar,0.0
+cat__district_Tikamgarh,0.0
+cat__district_Thoubal,0.0
+cat__district_Udupi,0.0
+cat__district_Solan,0.0
+cat__district_Ujjain,0.0
+cat__district_Siwan,0.0
+cat__district_Ukhrul,0.0
+cat__district_Umaria,0.0
+cat__district_Unakoti,0.0
+cat__district_Unnao,0.0
+cat__district_Upper Siang,0.0
+cat__district_West Garo Hills,0.0
+cat__district_West Godavari,0.0
+cat__district_West Jaintia Hills,0.0
+cat__crop_season_Chickpea__Kharif,0.0
+cat__district_Sikar,0.0
+cat__district_Sonepur,0.0
+cat__crop_Wheat,0.0
+cat__season_Autumn,0.0
+cat__district_Tawang,0.0
+cat__season_Rabi,0.0
+cat__season_Summer,0.0
+cat__district_Tapi,0.0
+cat__season_Winter,0.0
+cat__crop_season_Chickpea__Rabi,0.0
+cat__district_West Kameng,0.0
+cat__crop_season_Chickpea__Whole Year,0.0
+cat__crop_season_Chickpea__Winter,0.0
+cat__district_Sidhi,0.0
+cat__district_Tamenglong,0.0
+cat__crop_season_Cotton__Autumn,0.0
+cat__district_Siddharth Nagar,0.0
+cat__district_Sonipat,0.0
+cat__district_Tirunelveli,0.0
+cat__crop_season_Cotton__Rabi,0.0
+cat__crop_Soybean,0.0
+cat__crop_Rice,0.0
+cat__district_Tehri Garhwal,0.0
+cat__crop_Pigeon Pea,0.0
+cat__district_The Nilgiris,0.0
+cat__district_Sirohi,0.0
+cat__district_Sirmaur,0.0
+cat__district_West Singhbhum,0.0
+cat__district_West Tripura,0.0
+cat__district_Wokha,0.0
+cat__district_Singrauli,0.0
+cat__district_Yadgir,0.0
+cat__district_Yamunanagar,0.0
+cat__district_Yanam,0.0
+cat__district_Yavatmal,0.0
+cat__district_Zunheboto,0.0
+cat__district_Sindhudurg,0.0
+cat__crop_Chickpea,0.0
+cat__crop_Cotton,0.0
+cat__crop_Groundnut,0.0
+cat__district_Thane,0.0
+cat__district_South Tripura,0.0
+cat__crop_Mustard,0.0
+cat__district_South West Garo Hills,0.0
+cat__state_crop_Dadra And Nagar Haveli__Pigeon Pea,0.0
+cat__state_crop_Arunachal Pradesh__Soybean,0.0
+cat__state_crop_Puducherry__Groundnut,0.0
+cat__state_crop_Nagaland__Rice,0.0
+cat__state_crop_Nagaland__Soybean,0.0
+cat__state_crop_Nagaland__Wheat,0.0
+cat__state_crop_Odisha__Chickpea,0.0
+cat__state_crop_Odisha__Cotton,0.0
+cat__state_crop_Odisha__Groundnut,0.0
+cat__state_crop_Odisha__Maize,0.0
+cat__state_crop_Odisha__Mustard,0.0
+cat__state_crop_Odisha__Pigeon Pea,0.0
+cat__state_crop_Odisha__Rice,0.0
+cat__state_crop_Odisha__Soybean,0.0
+cat__state_crop_Odisha__Wheat,0.0
+cat__state_crop_Puducherry__Cotton,0.0
+cat__state_crop_Puducherry__Mustard,0.0
+cat__state_crop_Arunachal Pradesh__Wheat,0.0
+cat__state_crop_Puducherry__Rice,0.0
+cat__state_crop_Punjab__Chickpea,0.0
+cat__state_crop_Punjab__Cotton,0.0
+cat__state_crop_Punjab__Groundnut,0.0
+cat__state_crop_Punjab__Maize,0.0
+cat__state_crop_Punjab__Mustard,0.0
+cat__state_crop_Punjab__Pigeon Pea,0.0
+cat__state_crop_Punjab__Rice,0.0
+cat__state_crop_Punjab__Wheat,0.0
+cat__state_crop_Rajasthan__Chickpea,0.0
+cat__state_crop_Rajasthan__Cotton,0.0
+cat__state_crop_Rajasthan__Groundnut,0.0
+cat__state_crop_Rajasthan__Maize,0.0
+cat__state_crop_Nagaland__Pigeon Pea,0.0
+cat__state_crop_Nagaland__Mustard,0.0
+cat__state_crop_Nagaland__Maize,0.0
+cat__state_crop_Nagaland__Groundnut,0.0
+cat__state_crop_Manipur__Cotton,0.0
+cat__state_crop_Manipur__Groundnut,0.0
+cat__state_crop_Manipur__Maize,0.0
+cat__state_crop_Manipur__Mustard,0.0
+cat__state_crop_Manipur__Pigeon Pea,0.0
+cat__state_crop_Manipur__Rice,0.0
+cat__state_crop_Manipur__Soybean,0.0
+cat__state_crop_Manipur__Wheat,0.0
+cat__state_crop_Meghalaya__Chickpea,0.0
+cat__state_crop_Meghalaya__Cotton,0.0
+cat__state_crop_Meghalaya__Maize,0.0
+cat__state_crop_Meghalaya__Mustard,0.0
+cat__state_crop_Meghalaya__Pigeon Pea,0.0
+cat__state_crop_Meghalaya__Rice,0.0
+cat__state_crop_Meghalaya__Soybean,0.0
+cat__state_crop_Meghalaya__Wheat,0.0
+cat__state_crop_Mizoram__Chickpea,0.0
+cat__state_crop_Mizoram__Cotton,0.0
+cat__state_crop_Mizoram__Groundnut,0.0
+cat__state_crop_Mizoram__Maize,0.0
+cat__state_crop_Mizoram__Mustard,0.0
+cat__state_crop_Mizoram__Pigeon Pea,0.0
+cat__state_crop_Mizoram__Rice,0.0
+cat__state_crop_Mizoram__Soybean,0.0
+cat__state_crop_Mizoram__Wheat,0.0
+cat__state_crop_Nagaland__Chickpea,0.0
+cat__state_crop_Nagaland__Cotton,0.0
+cat__state_crop_Rajasthan__Mustard,0.0
+cat__state_crop_Rajasthan__Pigeon Pea,0.0
+cat__state_crop_Rajasthan__Rice,0.0
+cat__state_crop_Tripura__Soybean,0.0
+cat__state_crop_Tripura__Wheat,0.0
+cat__state_crop_Uttar Pradesh__Chickpea,0.0
+cat__state_crop_Uttar Pradesh__Cotton,0.0
+cat__state_crop_Uttar Pradesh__Groundnut,0.0
+cat__state_crop_Uttar Pradesh__Maize,0.0
+cat__state_crop_Uttar Pradesh__Mustard,0.0
+cat__state_crop_Uttar Pradesh__Pigeon Pea,0.0
+cat__state_crop_Uttar Pradesh__Rice,0.0
+cat__state_crop_Uttar Pradesh__Soybean,0.0
+cat__state_crop_Uttar Pradesh__Wheat,0.0
+cat__state_crop_Uttarakhand__Chickpea,0.0
+cat__state_crop_Uttarakhand__Groundnut,0.0
+cat__state_crop_Uttarakhand__Maize,0.0
+cat__state_crop_Uttarakhand__Mustard,0.0
+cat__state_crop_Uttarakhand__Pigeon Pea,0.0
+cat__state_crop_Uttarakhand__Rice,0.0
+cat__state_crop_Uttarakhand__Soybean,0.0
+cat__state_crop_Uttarakhand__Sugarcane,0.0
+cat__state_crop_Uttarakhand__Wheat,0.0
+cat__state_crop_West Bengal__Chickpea,0.0
+cat__state_crop_West Bengal__Cotton,0.0
+cat__state_crop_West Bengal__Groundnut,0.0
+cat__state_crop_West Bengal__Maize,0.0
+cat__state_crop_West Bengal__Mustard,0.0
+cat__state_crop_West Bengal__Pigeon Pea,0.0
+cat__state_crop_West Bengal__Rice,0.0
+cat__state_crop_West Bengal__Soybean,0.0
+cat__state_crop_Tripura__Sugarcane,0.0
+cat__state_crop_Tripura__Rice,0.0
+cat__state_crop_Rajasthan__Soybean,0.0
+cat__state_crop_Tripura__Pigeon Pea,0.0
+cat__state_crop_Rajasthan__Wheat,0.0
+cat__state_crop_Sikkim__Maize,0.0
+cat__state_crop_Sikkim__Mustard,0.0
+cat__state_crop_Sikkim__Rice,0.0
+cat__state_crop_Sikkim__Soybean,0.0
+cat__state_crop_Sikkim__Wheat,0.0
+cat__state_crop_Tamil Nadu__Chickpea,0.0
+cat__state_crop_Tamil Nadu__Cotton,0.0
+cat__state_crop_Tamil Nadu__Groundnut,0.0
+cat__state_crop_Tamil Nadu__Mustard,0.0
+cat__state_crop_Tamil Nadu__Pigeon Pea,0.0
+cat__state_crop_Tamil Nadu__Rice,0.0
+cat__state_crop_Tamil Nadu__Wheat,0.0
+cat__state_crop_Telangana__Chickpea,0.0
+cat__state_crop_Telangana__Cotton,0.0
+cat__state_crop_Telangana__Groundnut,0.0
+cat__state_crop_Telangana__Maize,0.0
+cat__state_crop_Telangana__Mustard,0.0
+cat__state_crop_Telangana__Pigeon Pea,0.0
+cat__state_crop_Telangana__Rice,0.0
+cat__state_crop_Telangana__Soybean,0.0
+cat__state_crop_Telangana__Wheat,0.0
+cat__state_crop_Tripura__Chickpea,0.0
+cat__state_crop_Tripura__Cotton,0.0
+cat__state_crop_Tripura__Groundnut,0.0
+cat__state_crop_Tripura__Maize,0.0
+cat__state_crop_Tripura__Mustard,0.0
+cat__state_crop_Manipur__Chickpea,0.0
+cat__state_crop_Maharashtra__Wheat,0.0
+cat__state_crop_Maharashtra__Soybean,0.0
+cat__state_crop_Chhattisgarh__Wheat,0.0
+cat__state_crop_Dadra And Nagar Haveli__Groundnut,0.0
+cat__state_crop_Dadra And Nagar Haveli__Maize,0.0
+cat__state_crop_Dadra And Nagar Haveli__Mustard,0.0
+cat__district_Senapati,0.0
+cat__state_crop_Dadra And Nagar Haveli__Rice,0.0
+cat__state_crop_Dadra And Nagar Haveli__Sugarcane,0.0
+cat__state_crop_Dadra And Nagar Haveli__Wheat,0.0
+cat__state_crop_Daman And Diu__Rice,0.0
+cat__state_crop_Delhi__Chickpea,0.0
+cat__state_crop_Delhi__Cotton,0.0
+cat__state_crop_Delhi__Maize,0.0
+cat__state_crop_Delhi__Pigeon Pea,0.0
+cat__state_crop_Delhi__Rice,0.0
+cat__state_crop_Delhi__Wheat,0.0
+cat__state_crop_Goa__Groundnut,0.0
+cat__state_crop_Goa__Maize,0.0
+cat__state_crop_Goa__Rice,0.0
+cat__state_crop_Goa__Sugarcane,0.0
+cat__state_crop_Gujarat__Chickpea,0.0
+cat__state_crop_Gujarat__Cotton,0.0
+cat__state_crop_Gujarat__Groundnut,0.0
+cat__state_crop_Gujarat__Maize,0.0
+cat__state_crop_Gujarat__Mustard,0.0
+cat__state_crop_Gujarat__Pigeon Pea,0.0
+cat__state_crop_Gujarat__Rice,0.0
+cat__state_crop_Gujarat__Soybean,0.0
+cat__state_crop_Gujarat__Wheat,0.0
+cat__state_crop_Dadra And Nagar Haveli__Chickpea,0.0
+cat__state_crop_Chhattisgarh__Soybean,0.0
+cat__state_crop_Haryana__Cotton,0.0
+cat__state_crop_Chhattisgarh__Rice,0.0
+cat__state_crop_Assam__Chickpea,0.0
+cat__state_crop_Assam__Cotton,0.0
+cat__state_crop_Assam__Maize,0.0
+cat__state_crop_Assam__Mustard,0.0
+cat__state_crop_Assam__Pigeon Pea,0.0
+cat__state_crop_Assam__Rice,0.0
+cat__state_crop_Assam__Wheat,0.0
+cat__state_crop_Bihar__Chickpea,0.0
+cat__state_crop_Bihar__Cotton,0.0
+cat__state_crop_Bihar__Groundnut,0.0
+cat__state_crop_Bihar__Maize,0.0
+cat__state_crop_Bihar__Mustard,0.0
+cat__state_crop_Bihar__Pigeon Pea,0.0
+cat__state_crop_Bihar__Rice,0.0
+cat__state_crop_Bihar__Wheat,0.0
+cat__state_crop_Chandigarh__Chickpea,0.0
+cat__state_crop_Chandigarh__Maize,0.0
+cat__state_crop_Chandigarh__Mustard,0.0
+cat__state_crop_Chandigarh__Pigeon Pea,0.0
+cat__state_crop_Chandigarh__Rice,0.0
+cat__state_crop_Chandigarh__Wheat,0.0
+cat__state_crop_Chhattisgarh__Chickpea,0.0
+cat__state_crop_Chhattisgarh__Cotton,0.0
+cat__state_crop_Chhattisgarh__Groundnut,0.0
+cat__state_crop_Chhattisgarh__Maize,0.0
+cat__state_crop_Chhattisgarh__Mustard,0.0
+cat__state_crop_Chhattisgarh__Pigeon Pea,0.0
+cat__state_crop_Haryana__Chickpea,0.0
+cat__state_crop_Haryana__Groundnut,0.0
+cat__state_crop_Maharashtra__Rice,0.0
+cat__state_crop_Karnataka__Groundnut,0.0
+cat__state_crop_Karnataka__Mustard,0.0
+cat__state_crop_Karnataka__Pigeon Pea,0.0
+cat__state_crop_Karnataka__Rice,0.0
+cat__state_crop_Karnataka__Soybean,0.0
+cat__state_crop_Karnataka__Wheat,0.0
+cat__state_crop_Kerala__Cotton,0.0
+cat__state_crop_Kerala__Groundnut,0.0
+cat__state_crop_Kerala__Maize,0.0
+cat__state_crop_Kerala__Pigeon Pea,0.0
+cat__state_crop_Kerala__Rice,0.0
+cat__state_crop_Kerala__Soybean,0.0
+cat__state_crop_Kerala__Wheat,0.0
+cat__state_crop_Madhya Pradesh__Chickpea,0.0
+cat__state_crop_Madhya Pradesh__Cotton,0.0
+cat__state_crop_Madhya Pradesh__Groundnut,0.0
+cat__state_crop_Madhya Pradesh__Maize,0.0
+cat__state_crop_Madhya Pradesh__Mustard,0.0
+cat__state_crop_Madhya Pradesh__Pigeon Pea,0.0
+cat__state_crop_Madhya Pradesh__Rice,0.0
+cat__state_crop_Madhya Pradesh__Soybean,0.0
+cat__state_crop_Madhya Pradesh__Wheat,0.0
+cat__state_crop_Maharashtra__Chickpea,0.0
+cat__state_crop_Maharashtra__Cotton,0.0
+cat__state_crop_Maharashtra__Groundnut,0.0
+cat__state_crop_Maharashtra__Maize,0.0
+cat__state_crop_Maharashtra__Mustard,0.0
+cat__state_crop_Maharashtra__Pigeon Pea,0.0
+cat__state_crop_Karnataka__Maize,0.0
+cat__state_crop_Karnataka__Cotton,0.0
+cat__state_crop_Haryana__Maize,0.0
+cat__state_crop_Karnataka__Chickpea,0.0
+cat__state_crop_Haryana__Mustard,0.0
+cat__state_crop_Haryana__Pigeon Pea,0.0
+cat__state_crop_Haryana__Rice,0.0
+cat__state_crop_Haryana__Wheat,0.0
+cat__state_crop_Himachal Pradesh__Chickpea,0.0
+cat__state_crop_Himachal Pradesh__Cotton,0.0
+cat__state_crop_Himachal Pradesh__Groundnut,0.0
+cat__state_crop_Himachal Pradesh__Maize,0.0
+cat__state_crop_Himachal Pradesh__Mustard,0.0
+cat__state_crop_Himachal Pradesh__Pigeon Pea,0.0
+cat__state_crop_Himachal Pradesh__Rice,0.0
+cat__state_crop_Himachal Pradesh__Soybean,0.0
+cat__state_crop_Himachal Pradesh__Wheat,0.0
+cat__state_crop_Jammu And Kashmir__Chickpea,0.0
+cat__state_crop_Jammu And Kashmir__Cotton,0.0
+cat__state_crop_Jammu And Kashmir__Groundnut,0.0
+cat__state_crop_Jammu And Kashmir__Maize,0.0
+cat__state_crop_Jammu And Kashmir__Mustard,0.0
+cat__state_crop_Jammu And Kashmir__Pigeon Pea,0.0
+cat__state_crop_Jammu And Kashmir__Rice,0.0
+cat__state_crop_Jammu And Kashmir__Wheat,0.0
+cat__state_crop_Jharkhand__Chickpea,0.0
+cat__state_crop_Jharkhand__Maize,0.0
+cat__state_crop_Jharkhand__Mustard,0.0
+cat__state_crop_Jharkhand__Pigeon Pea,0.0
+cat__state_crop_Jharkhand__Rice,0.0
+cat__state_crop_Jharkhand__Wheat,0.0
+cat__district_Seoni,0.0
+cat__district_Raigad,0.0
+cat__district_Sehore,0.0
+cat__district_Deoghar,0.0
+cat__district_Devbhumi Dwarka,0.0
+cat__district_Dewas,0.0
+cat__district_Dhalai,0.0
+cat__district_Dhamtari,0.0
+cat__district_Dhanbad,0.0
+cat__district_Dhar,0.0
+cat__district_Dharmapuri,0.0
+cat__district_Dhemaji,0.0
+cat__district_Dhenkanal,0.0
+cat__district_Dholpur,0.0
+cat__district_Dhubri,0.0
+cat__district_Dhule,0.0
+cat__district_Dibang Valley,0.0
+cat__district_Dibrugarh,0.0
+cat__district_Dima Hasao,0.0
+cat__district_Dinajpur Dakshin,0.0
+cat__district_Dinajpur Uttar,0.0
+cat__district_Dindori,0.0
+cat__district_Doda,0.0
+cat__district_Dohad,0.0
+cat__district_Dumka,0.0
+cat__district_Dungarpur,0.0
+cat__district_Durg,0.0
+cat__district_East District,0.0
+cat__district_East Garo Hills,0.0
+cat__district_East Godavari,0.0
+cat__district_East Jaintia Hills,0.0
+cat__district_Deoria,0.0
+cat__district_Deogarh,0.0
+cat__district_Jabalpur,0.0
+cat__district_Delhi_Total,0.0
+cat__district_Chikballapur,0.0
+cat__district_Chikmagalur,0.0
+cat__district_Chirang,0.0
+cat__district_Chitradurga,0.0
+cat__district_Chitrakoot,0.0
+cat__district_Chittoor,0.0
+cat__district_Chittorgarh,0.0
+cat__district_Churachandpur,0.0
+cat__district_Churu,0.0
+cat__district_Coimbatore,0.0
+cat__district_Coochbehar,0.0
+cat__district_Cuddalore,0.0
+cat__district_Cuttack,0.0
+cat__district_Dadra And Nagar Haveli,0.0
+cat__district_Dakshin Kannad,0.0
+cat__district_Daman,0.0
+cat__district_Daman And Diu,0.0
+cat__district_Damoh,0.0
+cat__district_Dang,0.0
+cat__district_Dantewada,0.0
+cat__district_Darbhanga,0.0
+cat__district_Darjeeling,0.0
+cat__district_Darrang,0.0
+cat__district_Datia,0.0
+cat__district_Dausa,0.0
+cat__district_Dehradun,0.0
+cat__district_Delhi,0.0
+cat__district_East Kameng,0.0
+cat__district_East Khasi Hills,0.0
+cat__district_East Singhbum,0.0
+cat__district_Etah,0.0
+cat__district_Gondia,0.0
+cat__district_Gopalganj,0.0
+cat__district_Gorakhpur,0.0
+cat__district_Gumla,0.0
+cat__district_Guna,0.0
+cat__district_Guntur,0.0
+cat__district_Gurdaspur,0.0
+cat__district_Gwalior,0.0
+cat__district_Hamirpur,0.0
+cat__district_Hanumangarh,0.0
+cat__district_Hapur,0.0
+cat__district_Harda,0.0
+cat__district_Hardoi,0.0
+cat__district_Haridwar,0.0
+cat__district_Hassan,0.0
+cat__district_Hathras,0.0
+cat__district_Haveri,0.0
+cat__district_Hazaribagh,0.0
+cat__district_Hingoli,0.0
+cat__district_Hisar,0.0
+cat__district_Hoshangabad,0.0
+cat__district_Hoshiarpur,0.0
+cat__district_Howrah,0.0
+cat__district_Hyderabad,0.0
+cat__district_Idukki,0.0
+cat__district_Imphal East,0.0
+cat__district_Imphal West,0.0
+cat__district_Gonda,0.0
+cat__district_Gomati,0.0
+cat__district_Golaghat,0.0
+cat__district_Gadchiroli,0.0
+cat__district_Etawah,0.0
+cat__district_Faizabad,0.0
+cat__district_Faridabad,0.0
+cat__district_Faridkot,0.0
+cat__district_Farrukhabad,0.0
+cat__district_Fatehabad,0.0
+cat__district_Fatehgarh Sahib,0.0
+cat__district_Fatehpur,0.0
+cat__district_Fazilka,0.0
+cat__district_Firozabad,0.0
+cat__district_Firozepur,0.0
+cat__district_Gadag,0.0
+cat__district_Gajapati,0.0
+cat__district_Godda,0.0
+cat__district_Ganderbal,0.0
+cat__district_Gandhinagar,0.0
+cat__district_Ganganagar,0.0
+cat__district_Ganjam,0.0
+cat__district_Gariyaband,0.0
+cat__district_Gautam Buddha Nagar,0.0
+cat__district_Gaya,0.0
+cat__district_Ghaziabad,0.0
+cat__district_Gir Somnath,0.0
+cat__district_Giridih,0.0
+cat__district_Goa,0.0
+cat__district_Goalpara,0.0
+cat__district_Chhotaudepur,0.0
+cat__district_Chhindwara,0.0
+cat__district_Chhatarpur,0.0
+cat__district_Baloda Bazar,0.0
+cat__district_Ambedkar Nagar,0.0
+cat__district_Amethi,0.0
+cat__district_Amravati,0.0
+cat__district_Amreli,0.0
+cat__district_Amritsar,0.0
+cat__district_Amroha,0.0
+cat__district_Anand,0.0
+cat__district_Anantapur,0.0
+cat__district_Anantnag,0.0
+cat__district_Anjaw,0.0
+cat__district_Anugul,0.0
+cat__district_Anuppur,0.0
+cat__district_Araria,0.0
+cat__district_Aravalli,0.0
+cat__district_Ariyalur,0.0
+cat__district_Ashoknagar,0.0
+cat__district_Auraiya,0.0
+cat__district_Azamgarh,0.0
+cat__district_Badgam,0.0
+cat__district_Bagalkot,0.0
+cat__district_Bageshwar,0.0
+cat__district_Baghpat,0.0
+cat__district_Bahraich,0.0
+cat__district_Baksa,0.0
+cat__district_Balangir,0.0
+cat__district_Baleshwar,0.0
+cat__district_Ballia,0.0
+cat__district_Ambala,0.0
+cat__district_Alwar,0.0
+cat__district_Almora,0.0
+cat__state_Uttar Pradesh,0.0
+cat__state_Andaman And Nicobar Islands,0.0
+cat__state_Chandigarh,0.0
+cat__state_Dadra And Nagar Haveli,0.0
+cat__state_Daman And Diu,0.0
+cat__state_Delhi,0.0
+cat__state_Goa,0.0
+cat__state_Jharkhand,0.0
+cat__state_Manipur,0.0
+cat__state_Odisha,0.0
+cat__state_Sikkim,0.0
+cat__state_Telangana,0.0
+cat__state_Tripura,0.0
+cat__state_Uttarakhand,0.0
+cat__district_Allahabad,0.0
+cat__district_24 Paraganas North,0.0
+cat__district_24 Paraganas South,0.0
+cat__district_Adilabad,0.0
+cat__district_Agar Malwa,0.0
+cat__district_Agra,0.0
+cat__district_Ahmednagar,0.0
+cat__district_Aizawl,0.0
+cat__district_Ajmer,0.0
+cat__district_Akola,0.0
+cat__district_Alappuzha,0.0
+cat__district_Aligarh,0.0
+cat__district_Alirajpur,0.0
+cat__district_Balod,0.0
+cat__district_Banas Kantha,0.0
+cat__district_Chatra,0.0
+cat__district_Banda,0.0
+cat__district_Bhopal,0.0
+cat__district_Bijapur,0.0
+cat__district_Bijnor,0.0
+cat__district_Bilaspur,0.0
+cat__district_Bishnupur,0.0
+cat__district_Bokaro,0.0
+cat__district_Bongaigaon,0.0
+cat__district_Botad,0.0
+cat__district_Boudh,0.0
+cat__district_Budaun,0.0
+cat__district_Bulandshahr,0.0
+cat__district_Buldhana,0.0
+cat__district_Bundi,0.0
+cat__district_Burhanpur,0.0
+cat__district_Buxar,0.0
+cat__district_Cachar,0.0
+cat__district_Chamarajanagar,0.0
+cat__district_Chamba,0.0
+cat__district_Chamoli,0.0
+cat__district_Champawat,0.0
+cat__district_Champhai,0.0
+cat__district_Chandauli,0.0
+cat__district_Chandel,0.0
+cat__district_Chandigarh,0.0
+cat__district_Chandrapur,0.0
+cat__district_Changlang,0.0
+cat__district_Charki Dadri,0.0
+cat__district_Bhojpur,0.0
+cat__district_Bhiwani,0.0
+cat__district_Bhind,0.0
+cat__district_Bastar,0.0
+cat__district_Bandipora,0.0
+cat__district_Bangalore Rural,0.0
+cat__district_Banka,0.0
+cat__district_Barabanki,0.0
+cat__district_Baramulla,0.0
+cat__district_Baran,0.0
+cat__district_Bareilly,0.0
+cat__district_Bargarh,0.0
+cat__district_Barmer,0.0
+cat__district_Barnala,0.0
+cat__district_Barpeta,0.0
+cat__district_Barwani,0.0
+cat__district_Basti,0.0
+cat__district_Bhilwara,0.0
+cat__district_Bathinda,0.0
+cat__district_Beed,0.0
+cat__district_Begusarai,0.0
+cat__district_Belgaum,0.0
+cat__district_Bemetara,0.0
+cat__district_Bengaluru Urban,0.0
+cat__district_Betul,0.0
+cat__district_Bhadrak,0.0
+cat__district_Bhagalpur,0.0
+cat__district_Bhandara,0.0
+cat__district_Bharatpur,0.0
+cat__district_Bhavnagar,0.0
+cat__district_Indore,0.0
+cat__district_Jagatsinghapur,0.0
+cat__district_Satna,0.0
+cat__district_Nanded,0.0
+cat__district_Narayanpur,0.0
+cat__district_Narmada,0.0
+cat__district_Narsinghpur,0.0
+cat__district_Nashik,0.0
+cat__district_Navsari,0.0
+cat__district_Nayagarh,0.0
+cat__district_Nicobars,0.0
+cat__district_North And Middle Andaman,0.0
+cat__district_North District,0.0
+cat__district_North Garo Hills,0.0
+cat__district_North Goa,0.0
+cat__district_North Tripura,0.0
+cat__district_Nuapada,0.0
+cat__district_Osmanabad,0.0
+cat__district_Pakur,0.0
+cat__district_Palakkad,0.0
+cat__district_Palamu,0.0
+cat__district_Palghar,0.0
+cat__district_Pali,0.0
+cat__district_Palwal,0.0
+cat__district_Panch Mahals,0.0
+cat__district_Panchkula,0.0
+cat__district_Panipat,0.0
+cat__district_Panna,0.0
+cat__district_Papum Pare,0.0
+cat__district_Parbhani,0.0
+cat__district_Pashchim Champaran,0.0
+cat__district_Nandurbar,0.0
+cat__district_Namsai,0.0
+cat__district_Jaipur,0.0
+cat__district_Nalbari,0.0
+cat__district_Mayurbhanj,0.0
+cat__district_Medak,0.0
+cat__district_Medinipur East,0.0
+cat__district_Meerut,0.0
+cat__district_Mewat,0.0
+cat__district_Mirzapur,0.0
+cat__district_Moga,0.0
+cat__district_Mokokchung,0.0
+cat__district_Mon,0.0
+cat__district_Moradabad,0.0
+cat__district_Morbi,0.0
+cat__district_Morena,0.0
+cat__district_Mumbai,0.0
+cat__district_Mungeli,0.0
+cat__district_Munger,0.0
+cat__district_Murshidabad,0.0
+cat__district_Muzaffarnagar,0.0
+cat__district_Muzaffarpur,0.0
+cat__district_Mysore,0.0
+cat__district_Nabarangpur,0.0
+cat__district_Nadia,0.0
+cat__district_Nagaon,0.0
+cat__district_Nagapattinam,0.0
+cat__district_Nagaur,0.0
+cat__district_Nagpur,0.0
+cat__district_Nainital,0.0
+cat__district_Nalanda,0.0
+cat__district_Patan,0.0
+cat__district_Pathankot,0.0
+cat__district_Patiala,0.0
+cat__district_Patna,0.0
+cat__district_Rayagada,0.0
+cat__district_Reasi,0.0
+cat__district_Rewa,0.0
+cat__district_Rewari,0.0
+cat__district_Ri Bhoi,0.0
+cat__district_Rohtak,0.0
+cat__district_Rohtas,0.0
+cat__district_Rudra Prayag,0.0
+cat__district_Rupnagar,0.0
+cat__district_Sabar Kantha,0.0
+cat__district_Sagar,0.0
+cat__district_Saharanpur,0.0
+cat__district_Saharsa,0.0
+cat__district_Sahebganj,0.0
+cat__district_Saiha,0.0
+cat__district_Salem,0.0
+cat__district_Samastipur,0.0
+cat__district_Samba,0.0
+cat__district_Sambalpur,0.0
+cat__district_Sambhal,0.0
+cat__district_Sangli,0.0
+cat__district_Sangrur,0.0
+cat__district_Sant Kabeer Nagar,0.0
+cat__district_Sant Ravidas Nagar,0.0
+cat__district_Saraikela Kharsawan,0.0
+cat__district_Saran,0.0
+cat__district_Satara,0.0
+cat__district_Ratnagiri,0.0
+cat__district_Ranchi,0.0
+cat__district_Rampur,0.0
+cat__district_Purnia,0.0
+cat__district_Pauri Garhwal,0.0
+cat__district_Peren,0.0
+cat__district_Phek,0.0
+cat__district_Pilibhit,0.0
+cat__district_Pithoragarh,0.0
+cat__district_Poonch,0.0
+cat__district_Porbandar,0.0
+cat__district_Prakasam,0.0
+cat__district_Pratapgarh,0.0
+cat__district_Pudukkottai,0.0
+cat__district_Pulwama,0.0
+cat__district_Pune,0.0
+cat__district_Rae Bareli,0.0
+cat__district_Ramgarh,0.0
+cat__district_Raichur,0.0
+cat__district_Raigarh,0.0
+cat__district_Raipur,0.0
+cat__district_Raisen,0.0
+cat__district_Rajauri,0.0
+cat__district_Rajgarh,0.0
+cat__district_Rajkot,0.0
+cat__district_Rajnandgaon,0.0
+cat__district_Rajsamand,0.0
+cat__district_Ramanagara,0.0
+cat__district_Ramanathapuram,0.0
+cat__district_Ramban,0.0
+cat__district_Mau,0.0
+cat__district_Mathura,0.0
+cat__district_Marigaon,0.0
+cat__district_Kinnaur,0.0
+cat__district_Kandhamal,0.0
+cat__district_Kangra,0.0
+cat__district_Kanker,0.0
+cat__district_Kannauj,0.0
+cat__district_Kanniyakumari,0.0
+cat__district_Kanpur Dehat,0.0
+cat__district_Kanpur Nagar,0.0
+cat__district_Kapurthala,0.0
+cat__district_Karaikal,0.0
+cat__district_Karbi Anglong,0.0
+cat__district_Kargil,0.0
+cat__district_Karimganj,0.0
+cat__district_Karnal,0.0
+cat__district_Karur,0.0
+cat__district_Kasganj,0.0
+cat__district_Kathua,0.0
+cat__district_Katihar,0.0
+cat__district_Katni,0.0
+cat__district_Kaushambi,0.0
+cat__district_Kendrapara,0.0
+cat__district_Khagaria,0.0
+cat__district_Khammam,0.0
+cat__district_Khandwa,0.0
+cat__district_Khargone,0.0
+cat__district_Kheri,0.0
+cat__district_Khordha,0.0
+cat__district_Khowai,0.0
+cat__district_Kamrup Metro,0.0
+cat__district_Kalahandi,0.0
+cat__district_Kaithal,0.0
+cat__district_Jashpur,0.0
+cat__district_Jaisalmer,0.0
+cat__district_Jajapur,0.0
+cat__district_Jalandhar,0.0
+cat__district_Jalaun,0.0
+cat__district_Jalgaon,0.0
+cat__district_Jalna,0.0
+cat__district_Jalore,0.0
+cat__district_Jalpaiguri,0.0
+cat__district_Jamnagar,0.0
+cat__district_Jamtara,0.0
+cat__district_Jamui,0.0
+cat__district_Janjgir-Champa,0.0
+cat__district_Jaunpur,0.0
+cat__district_Kaimur (Bhabua),0.0
+cat__district_Jhabua,0.0
+cat__district_Jhajjar,0.0
+cat__district_Jhalawar,0.0
+cat__district_Jharsuguda,0.0
+cat__district_Jhunjhunu,0.0
+cat__district_Jind,0.0
+cat__district_Jodhpur,0.0
+cat__district_Jorhat,0.0
+cat__district_Junagadh,0.0
+cat__district_Kabirdham,0.0
+cat__district_Kachchh,0.0
+cat__district_Kadapa,0.0
+cat__district_Khunti,0.0
+cat__district_Kiphire,0.0
+cat__district_Mansa,0.0
+cat__district_Kishanganj,0.0
+cat__district_Lawngtlai,0.0
+cat__district_Leh Ladakh,0.0
+cat__district_Lohit,0.0
+cat__district_Longding,0.0
+cat__district_Longleng,0.0
+cat__district_Lower Dibang Valley,0.0
+cat__district_Lucknow,0.0
+cat__district_Ludhiana,0.0
+cat__district_Lunglei,0.0
+cat__district_Madhepura,0.0
+cat__district_Madhubani,0.0
+cat__district_Madurai,0.0
+cat__district_Maharajganj,0.0
+cat__district_Mahasamund,0.0
+cat__district_Mahe,0.0
+cat__district_Mahendragarh,0.0
+cat__district_Mahesana,0.0
+cat__district_Mahisagar,0.0
+cat__district_Mahoba,0.0
+cat__district_Mainpuri,0.0
+cat__district_Malappuram,0.0
+cat__district_Maldah,0.0
+cat__district_Malkangiri,0.0
+cat__district_Mamit,0.0
+cat__district_Mandi,0.0
+cat__district_Mandla,0.0
+cat__district_Mandya,0.0
+cat__district_Latehar,0.0
+cat__district_Lalitpur,0.0
+cat__district_Lakhisarai,0.0
+cat__district_Korba,0.0
+cat__district_Kishtwar,0.0
+cat__district_Kodagu,0.0
+cat__district_Koderma,0.0
+cat__district_Kohima,0.0
+cat__district_Kokrajhar,0.0
+cat__district_Kolar,0.0
+cat__district_Kolasib,0.0
+cat__district_Kolhapur,0.0
+cat__district_Kollam,0.0
+cat__district_Kondagaon,0.0
+cat__district_Koppal,0.0
+cat__district_Koraput,0.0
+cat__district_Korea,0.0
+cat__district_Lakhimpur,0.0
+cat__district_Kota,0.0
+cat__district_Kottayam,0.0
+cat__district_Kozhikode,0.0
+cat__district_Kra Daadi,0.0
+cat__district_Kulgam,0.0
+cat__district_Kullu,0.0
+cat__district_Kupwara,0.0
+cat__district_Kurnool,0.0
+cat__district_Kurukshetra,0.0
+cat__district_Kurung Kumey,0.0
+cat__district_Kushi Nagar,0.0
+cat__district_Lahul And Spiti,0.0
+cat__state_crop_West Bengal__Wheat,0.0

@@ -1,0 +1,41 @@
+{
+  "model_version": "v1.0.0",
+  "best_model": "RandomForest",
+  "best_params": {
+    "max_depth": null,
+    "n_estimators": 150
+  },
+  "random_state": 42,
+  "num_classes": 22,
+  "classes": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "engine_a_yield_supported_map": {
+    "rice": "Rice",
+    "maize": "Maize",
+    "chickpea": "Chickpea",
+    "pigeonpeas": "Pigeon Pea",
+    "cotton": "Cotton"
+  }
+}

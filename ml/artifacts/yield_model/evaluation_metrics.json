@@ -1,0 +1,109 @@
+{
+  "model_version": "v1.0.0",
+  "best_global_model": "XGBoost",
+  "primary_inference_strategy": "global",
+  "global_val_metrics": {
+    "mae": 1.1849,
+    "rmse": 4.1857,
+    "r2": 0.9445,
+    "wape_pct": 18.13,
+    "mape_safe_pct": 32.58,
+    "mape_coverage_pct": 98.86
+  },
+  "global_test_metrics": {
+    "mae": 1.1621,
+    "rmse": 4.0562,
+    "r2": 0.9509,
+    "wape_pct": 17.15,
+    "mape_safe_pct": 32.32,
+    "mape_coverage_pct": 99.22
+  },
+  "crop_specific_val_metrics": {
+    "mae": 1.1826,
+    "rmse": 4.1876,
+    "r2": 0.9445,
+    "wape_pct": 18.09,
+    "mape_safe_pct": 28.91,
+    "mape_coverage_pct": 98.86
+  },
+  "crop_specific_test_metrics": {
+    "mae": 1.1521,
+    "rmse": 3.9901,
+    "r2": 0.9525,
+    "wape_pct": 17.01,
+    "mape_safe_pct": 28.32,
+    "mape_coverage_pct": 99.22
+  },
+  "geographic_generalization_unseen_districts": {
+    "mae": 1.0747,
+    "rmse": 4.1354,
+    "r2": 0.9503,
+    "wape_pct": 15.8,
+    "mape_safe_pct": 37.28,
+    "mape_coverage_pct": 98.75,
+    "heldout_districts": 133,
+    "heldout_rows": 19134
+  },
+  "crop_uncertainty": {
+    "Rice": {
+      "test_mae": 0.3573,
+      "test_rmse": 0.4877,
+      "test_r2": 0.7541,
+      "test_wape_pct": 13.9
+    },
+    "Maize": {
+      "test_mae": 0.669,
+      "test_rmse": 1.0736,
+      "test_r2": 0.6906,
+      "test_wape_pct": 22.05
+    },
+    "Groundnut": {
+      "test_mae": 0.34,
+      "test_rmse": 0.4925,
+      "test_r2": 0.6878,
+      "test_wape_pct": 20.14
+    },
+    "Pigeon Pea": {
+      "test_mae": 0.2564,
+      "test_rmse": 0.3724,
+      "test_r2": 0.4519,
+      "test_wape_pct": 26.54
+    },
+    "Mustard": {
+      "test_mae": 0.2282,
+      "test_rmse": 0.3242,
+      "test_r2": 0.6517,
+      "test_wape_pct": 23.0
+    },
+    "Wheat": {
+      "test_mae": 0.3629,
+      "test_rmse": 0.4774,
+      "test_r2": 0.8532,
+      "test_wape_pct": 13.34
+    },
+    "Sugarcane": {
+      "test_mae": 9.8514,
+      "test_rmse": 13.8939,
+      "test_r2": 0.7819,
+      "test_wape_pct": 16.39
+    },
+    "Chickpea": {
+      "test_mae": 0.2329,
+      "test_rmse": 0.3158,
+      "test_r2": 0.4801,
+      "test_wape_pct": 20.92
+    },
+    "Cotton": {
+      "test_mae": 0.23,
+      "test_rmse": 0.2696,
+      "test_r2": -0.719,
+      "test_wape_pct": 62.25
+    },
+    "Soybean": {
+      "test_mae": 0.277,
+      "test_rmse": 0.3856,
+      "test_r2": 0.6373,
+      "test_wape_pct": 24.53
+    }
+  }
+}

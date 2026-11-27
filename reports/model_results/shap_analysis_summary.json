@@ -1,0 +1,247 @@
+{
+  "baseline_yield_t_ha": 6.4192,
+  "sample_size_analyzed": 1200,
+  "top_5_grouped_features": [
+    {
+      "feature": "hist_district_crop_season_mean",
+      "label": "District Historical Average Yield",
+      "mean_abs_shap": 4.86
+    },
+    {
+      "feature": "crop",
+      "label": "Selected Crop",
+      "mean_abs_shap": 1.0962
+    },
+    {
+      "feature": "prev_year_yield",
+      "label": "Previous-Year Yield",
+      "mean_abs_shap": 1.0962
+    },
+    {
+      "feature": "hist_rolling_3yr_yield",
+      "label": "Recent 3-Year Average Yield",
+      "mean_abs_shap": 0.8357
+    },
+    {
+      "feature": "hist_state_crop_season_mean",
+      "label": "State Historical Average Yield",
+      "mean_abs_shap": 0.6816
+    }
+  ],
+  "sample_individual_explanation": {
+    "predicted_yield_t_ha": 3.415,
+    "baseline_yield_t_ha": 6.4192,
+    "top_3_contributors": [
+      {
+        "feature": "hist_district_crop_season_mean",
+        "label": "District Historical Average Yield",
+        "value": 3.247,
+        "shap_value": -2.5198,
+        "abs_shap_value": 2.5198,
+        "direction": "reduced",
+        "explanation": "District Historical Average Yield (3.247) reduced the predicted yield by 2.52 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "hist_rolling_3yr_yield",
+        "label": "Recent 3-Year Average Yield",
+        "value": 3.66,
+        "shap_value": 0.4745,
+        "abs_shap_value": 0.4745,
+        "direction": "increased",
+        "explanation": "Recent 3-Year Average Yield (3.66) increased the predicted yield by 0.47 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "hist_state_crop_season_mean",
+        "label": "State Historical Average Yield",
+        "value": 2.819,
+        "shap_value": -0.3987,
+        "abs_shap_value": 0.3987,
+        "direction": "reduced",
+        "explanation": "State Historical Average Yield (2.819) reduced the predicted yield by 0.40 tonnes/ha relative to the model baseline."
+      }
+    ],
+    "all_contributions": [
+      {
+        "feature": "hist_district_crop_season_mean",
+        "label": "District Historical Average Yield",
+        "value": 3.247,
+        "shap_value": -2.5198,
+        "abs_shap_value": 2.5198,
+        "direction": "reduced",
+        "explanation": "District Historical Average Yield (3.247) reduced the predicted yield by 2.52 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "hist_rolling_3yr_yield",
+        "label": "Recent 3-Year Average Yield",
+        "value": 3.66,
+        "shap_value": 0.4745,
+        "abs_shap_value": 0.4745,
+        "direction": "increased",
+        "explanation": "Recent 3-Year Average Yield (3.66) increased the predicted yield by 0.47 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "hist_state_crop_season_mean",
+        "label": "State Historical Average Yield",
+        "value": 2.819,
+        "shap_value": -0.3987,
+        "abs_shap_value": 0.3987,
+        "direction": "reduced",
+        "explanation": "State Historical Average Yield (2.819) reduced the predicted yield by 0.40 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "crop",
+        "label": "Selected Crop",
+        "value": "Wheat",
+        "shap_value": -0.285,
+        "abs_shap_value": 0.285,
+        "direction": "reduced",
+        "explanation": "Selected Crop (Wheat) reduced the predicted yield by 0.29 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "prev_year_yield",
+        "label": "Previous-Year Yield",
+        "value": 3.878,
+        "shap_value": -0.2272,
+        "abs_shap_value": 0.2272,
+        "direction": "reduced",
+        "explanation": "Previous-Year Yield (3.878) reduced the predicted yield by 0.23 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "state_crop",
+        "label": "State & Crop Regional Profile",
+        "value": "Uttar Pradesh / Wheat",
+        "shap_value": -0.11,
+        "abs_shap_value": 0.11,
+        "direction": "reduced",
+        "explanation": "State & Crop Regional Profile (Uttar Pradesh / Wheat) reduced the predicted yield by 0.11 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "hist_district_crop_season_std",
+        "label": "District Historical Yield Volatility",
+        "value": 0.479,
+        "shap_value": -0.0585,
+        "abs_shap_value": 0.0585,
+        "direction": "reduced",
+        "explanation": "District Historical Yield Volatility (0.479) reduced the predicted yield by 0.06 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "start_year",
+        "label": "Agricultural Year",
+        "value": 2018,
+        "shap_value": 0.0551,
+        "abs_shap_value": 0.0551,
+        "direction": "increased",
+        "explanation": "Agricultural Year (2018) increased the predicted yield by 0.06 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "hist_crop_mean",
+        "label": "National Crop Historical Average",
+        "value": 2.173,
+        "shap_value": 0.0466,
+        "abs_shap_value": 0.0466,
+        "direction": "increased",
+        "explanation": "National Crop Historical Average (2.173) increased the predicted yield by 0.05 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "area_hectares",
+        "label": "Cultivated Area (hectares)",
+        "value": 101049.0,
+        "shap_value": 0.0368,
+        "abs_shap_value": 0.0368,
+        "direction": "increased",
+        "explanation": "Cultivated Area (hectares) (101049.0) increased the predicted yield by 0.04 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "years_since_1997",
+        "label": "Long-Term Productivity Trend (years since 1997)",
+        "value": 21,
+        "shap_value": 0.03,
+        "abs_shap_value": 0.03,
+        "direction": "increased",
+        "explanation": "Long-Term Productivity Trend (years since 1997) (21) increased the predicted yield by 0.03 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "hist_years_observed",
+        "label": "Years of Historical Data Observed",
+        "value": 21.0,
+        "shap_value": -0.0275,
+        "abs_shap_value": 0.0275,
+        "direction": "reduced",
+        "explanation": "Years of Historical Data Observed (21.0) reduced the predicted yield by 0.03 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "crop_season",
+        "label": "Crop & Season Combination",
+        "value": "Wheat / Rabi",
+        "shap_value": -0.0239,
+        "abs_shap_value": 0.0239,
+        "direction": "reduced",
+        "explanation": "Crop & Season Combination (Wheat / Rabi) reduced the predicted yield by 0.02 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "log_area_hectares",
+        "label": "Farm/District Scale (log area)",
+        "value": 11.523,
+        "shap_value": 0.0149,
+        "abs_shap_value": 0.0149,
+        "direction": "increased",
+        "explanation": "Farm/District Scale (log area) (11.523) increased the predicted yield by 0.01 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "district",
+        "label": "District",
+        "value": "Auraiya",
+        "shap_value": -0.0064,
+        "abs_shap_value": 0.0064,
+        "direction": "reduced",
+        "explanation": "District (Auraiya) reduced the predicted yield by 0.01 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "state",
+        "label": "State",
+        "value": "Uttar Pradesh",
+        "shap_value": -0.0058,
+        "abs_shap_value": 0.0058,
+        "direction": "reduced",
+        "explanation": "State (Uttar Pradesh) reduced the predicted yield by 0.01 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "area_vs_hist_district_ratio",
+        "label": "Area Change vs Historical Average",
+        "value": 1.058,
+        "shap_value": 0.0047,
+        "abs_shap_value": 0.0047,
+        "direction": "increased",
+        "explanation": "Area Change vs Historical Average (1.058) increased the predicted yield by 0.00 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "season",
+        "label": "Growing Season",
+        "value": "Rabi",
+        "shap_value": -0.003,
+        "abs_shap_value": 0.003,
+        "direction": "reduced",
+        "explanation": "Growing Season (Rabi) reduced the predicted yield by 0.00 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "has_prev_year_yield",
+        "label": "Availability of Prior-Year Yield Record",
+        "value": 1,
+        "shap_value": -0.0026,
+        "abs_shap_value": 0.0026,
+        "direction": "reduced",
+        "explanation": "Availability of Prior-Year Yield Record (1) reduced the predicted yield by 0.00 tonnes/ha relative to the model baseline."
+      },
+      {
+        "feature": "hist_district_vs_state_ratio",
+        "label": "District-to-State Historical Performance Ratio",
+        "value": 1.152,
+        "shap_value": 0.0017,
+        "abs_shap_value": 0.0017,
+        "direction": "increased",
+        "explanation": "District-to-State Historical Performance Ratio (1.152) increased the predicted yield by 0.00 tonnes/ha relative to the model baseline."
+      }
+    ],
+    "disclaimer": "These explanations describe how the machine learning model weighted your inputs relative to its training baseline. They reflect statistical patterns learned from historical data and do NOT prove causal agronomic relationships."
+  }
+}

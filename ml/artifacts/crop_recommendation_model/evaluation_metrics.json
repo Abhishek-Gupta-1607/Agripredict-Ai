@@ -1,0 +1,16 @@
+{
+  "model_version": "v1.0.0",
+  "best_model": "RandomForest",
+  "cv_macro_f1": 0.9914,
+  "test_accuracy": 0.9955,
+  "test_macro_precision": 0.9957,
+  "test_macro_recall": 0.9955,
+  "test_macro_f1": 0.9955,
+  "test_top3_accuracy": 1.0,
+  "class_balance": {
+    "is_balanced": true,
+    "samples_per_class_train": 80,
+    "resampling_applied": false,
+    "justification": "All 22 classes have exactly 80 training samples and 20 test samples each; resampling is unnecessary."
+  }
+}

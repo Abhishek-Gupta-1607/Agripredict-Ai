@@ -1,0 +1,25 @@
+{
+  "model_version": "v1.0.0",
+  "best_global_model": "XGBoost",
+  "best_global_params": {
+    "colsample_bytree": 0.8,
+    "learning_rate": 0.05,
+    "max_depth": 4,
+    "n_estimators": 200,
+    "subsample": 0.8
+  },
+  "primary_inference_strategy": "global",
+  "random_state": 42,
+  "supported_crops": [
+    "Chickpea",
+    "Cotton",
+    "Groundnut",
+    "Maize",
+    "Mustard",
+    "Pigeon Pea",
+    "Rice",
+    "Soybean",
+    "Sugarcane",
+    "Wheat"
+  ]
+}

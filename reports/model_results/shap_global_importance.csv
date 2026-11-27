@@ -1,0 +1,21 @@
+feature,label,mean_abs_shap
+hist_district_crop_season_mean,District Historical Average Yield,4.86
+crop,Selected Crop,1.0962
+prev_year_yield,Previous-Year Yield,1.0962
+hist_rolling_3yr_yield,Recent 3-Year Average Yield,0.8357
+hist_state_crop_season_mean,State Historical Average Yield,0.6816
+state_crop,State & Crop Regional Profile,0.417
+state,State,0.149
+hist_district_crop_season_std,District Historical Yield Volatility,0.1379
+start_year,Agricultural Year,0.1055
+hist_crop_mean,National Crop Historical Average,0.0948
+crop_season,Crop & Season Combination,0.07
+years_since_1997,Long-Term Productivity Trend (years since 1997),0.0477
+area_hectares,Cultivated Area (hectares),0.0475
+hist_years_observed,Years of Historical Data Observed,0.0391
+district,District,0.0171
+area_vs_hist_district_ratio,Area Change vs Historical Average,0.0167
+log_area_hectares,Farm/District Scale (log area),0.0125
+has_prev_year_yield,Availability of Prior-Year Yield Record,0.01
+hist_district_vs_state_ratio,District-to-State Historical Performance Ratio,0.0077
+season,Growing Season,0.0042

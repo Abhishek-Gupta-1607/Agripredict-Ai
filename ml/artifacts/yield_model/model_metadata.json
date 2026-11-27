@@ -1,0 +1,17 @@
+{
+  "model_version": "v1.0.0",
+  "trained_at_utc": "2026-11-27T20:54:59.294620+00:00",
+  "prediction_resolution": "District x Crop x Season x Agricultural Year",
+  "target_unit": "tonnes_per_hectare",
+  "train_years": "1997-2015",
+  "val_years": "2016-2017",
+  "test_years": "2018-2019",
+  "train_rows": 94734,
+  "val_rows": 12044,
+  "test_rows": 12479,
+  "limitations": [
+    "Model is trained on district-level historical statistics (1997-2019) without farm-level soil NPK or real-time seasonal weather inputs.",
+    "Predictions reflect expected district-level average yield given historical momentum and cultivated area, not guaranteed plot-level harvest.",
+    "Sudden extreme weather shocks (drought, hailstorm, unseasonal rain) are handled by Phase 8 Weather Alerts & Phase 7 Advisory Rules rather than this regression model."
+  ]
+}

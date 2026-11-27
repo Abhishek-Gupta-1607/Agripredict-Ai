@@ -1,0 +1,8 @@
+model,cv_macro_f1,train_accuracy,train_macro_f1,test_accuracy,test_macro_precision,test_macro_recall,test_macro_f1,test_top3_accuracy,best_params
+RandomForest,0.9914,1.0,1.0,0.9955,0.9957,0.9955,0.9955,1.0,"{""max_depth"": null, ""n_estimators"": 150}"
+XGBoost,0.9863,1.0,1.0,0.9886,0.9896,0.9886,0.9886,1.0,"{""learning_rate"": 0.1, ""max_depth"": 4, ""n_estimators"": 100}"
+SVM,0.9829,0.9943,0.9943,0.9886,0.9892,0.9886,0.9886,1.0,"{""C"": 10.0, ""kernel"": ""rbf""}"
+LogisticRegression,0.98,0.9903,0.9903,0.9886,0.9892,0.9886,0.9886,1.0,"{""C"": 10.0}"
+DecisionTree,0.976,0.9983,0.9983,0.9932,0.9935,0.9932,0.9932,0.9955,"{""max_depth"": 16, ""min_samples_leaf"": 1}"
+NaiveBayes,0.9679,0.9693,0.9686,0.9727,0.9783,0.9727,0.972,1.0,"{""var_smoothing"": 1e-06}"
+KNN,0.9638,1.0,1.0,0.9727,0.9759,0.9727,0.9727,0.9977,"{""n_neighbors"": 5, ""weights"": ""distance""}"

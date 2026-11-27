@@ -1,0 +1,9 @@
+model,cv_rmse,train_mae,train_rmse,train_r2,mae,rmse,r2,wape_pct,mape_safe_pct,best_params
+XGBoost,4.8111,1.0267,3.6965,0.9574,1.1849,4.1857,0.9445,18.13,32.58,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": 4, ""n_estimators"": 200, ""subsample"": 0.8}"
+GradientBoosting,4.6598,1.1629,4.0541,0.9487,1.2496,4.2038,0.9441,19.12,41.3,"{""learning_rate"": 0.05, ""max_depth"": 4}"
+RandomForest,4.5895,0.8427,3.4178,0.9636,1.1764,4.2818,0.942,18.0,29.33,"{""max_depth"": 16, ""min_samples_leaf"": 10}"
+Ridge,4.5888,1.2468,4.4643,0.9378,1.341,4.2858,0.9419,20.52,46.53,"{""alpha"": 25.0}"
+LightGBM,5.1114,0.9067,3.1967,0.9681,1.2024,4.3165,0.941,18.39,30.18,"{""learning_rate"": 0.05, ""n_estimators"": 200, ""num_leaves"": 31}"
+LinearRegression,,1.2869,4.3609,0.9407,1.4042,4.3191,0.941,21.48,51.48,{}
+Lasso,4.5649,1.3999,5.1155,0.9184,1.4035,4.3602,0.9398,21.47,49.3,"{""alpha"": 0.05}"
+DecisionTree,4.8704,1.1127,4.2601,0.9434,1.3005,4.6471,0.9316,19.9,31.02,"{""max_depth"": 8, ""min_samples_leaf"": 25}"
