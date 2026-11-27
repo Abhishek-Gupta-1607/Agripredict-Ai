@@ -639,7 +639,24 @@ def download_prediction_report(
         raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Prediction not found.")
 
     inp = pred.input_payload or {}
-    shap_top3 = (pred.shap_explanation_json or {}).get("top_3_contributors", [])
+    shap_exp = pred.shap_explanation_json or {}
+    shap_top3 = shap_exp.get("top_3_contributors", [])
+    unc = pred.uncertainty_json or {}
+
+    farm = db.get(Farm, pred.farm_id) if pred.farm_id else None
+    soil_rec = None
+    weather_rec = None
+    if farm is not None:
+        soil_rec = db.scalar(
+            select(SoilRecord)
+            .where(SoilRecord.farm_id == farm.id)
+            .order_by(SoilRecord.created_at.desc())
+        )
+        weather_rec = db.scalar(
+            select(WeatherRecord)
+            .where(WeatherRecord.location_id == farm.location_id)
+            .order_by(WeatherRecord.created_at.desc())
+        )
 
     linked_adv = db.scalar(
         select(Advisory).where(
@@ -647,6 +664,44 @@ def download_prediction_report(
             Advisory.user_id == current_user.id,
         )
     )
+    if linked_adv is None:
+        linked_adv = db.scalar(
+            select(Advisory)
+            .where(Advisory.user_id == current_user.id)
+            .order_by(Advisory.created_at.desc())
+        )
+
+    latest_rec_pred = db.scalar(
+        select(Prediction)
+        .where(
+            Prediction.user_id == current_user.id,
+            Prediction.prediction_type == "crop_recommendation",
+        )
+        .order_by(Prediction.created_at.desc())
+    )
+
+    regional_avg = "N/A"
+    national_avg = "N/A"
+    limitations: List[str] = []
+    try:
+        yp = get_yield_predictor()
+        y_ctx = yp.predict(
+            state=str(inp.get("state", "Punjab")),
+            district=str(inp.get("district", "Ludhiana")),
+            crop=str(inp.get("crop", "Wheat")),
+            season=str(inp.get("season", "Rabi")),
+            area_hectares=float(inp.get("area_hectares", 1.0)),
+            prediction_year=int(inp.get("prediction_year", 2020)),
+        )
+        if y_ctx.regional_crop_average_t_ha is not None:
+            regional_avg = y_ctx.regional_crop_average_t_ha
+        if y_ctx.national_crop_average_t_ha is not None:
+            national_avg = y_ctx.national_crop_average_t_ha
+        limitations.extend(y_ctx.limitations)
+    except Exception:
+        pass
+    if shap_exp.get("disclaimer"):
+        limitations.append(str(shap_exp["disclaimer"]))
 
     pdf_bytes = generate_prediction_pdf_bytes(
         {
@@ -654,6 +709,8 @@ def download_prediction_report(
             "model_version": pred.model_version_tag,
             "prediction_date": pred.created_at.strftime("%Y-%m-%d %H:%M UTC"),
             "farmer_name": current_user.full_name,
+            "farm_name": farm.name if farm else "Custom Farm Query",
+            "irrigation_type": farm.irrigation_type if farm else "Unspecified",
             "state": inp.get("state", "N/A"),
             "district": inp.get("district", "N/A"),
             "crop": inp.get("crop", "N/A"),
@@ -661,9 +718,40 @@ def download_prediction_report(
             "area_hectares": inp.get("area_hectares", "N/A"),
             "predicted_yield_t_ha": pred.predicted_yield_t_ha,
             "estimated_production_tonnes": pred.estimated_production_tonnes,
-            "regional_crop_average_t_ha": "See Dashboard",
+            "prediction_interval_t_ha": unc.get("interval_t_ha"),
+            "regional_crop_average_t_ha": regional_avg,
+            "national_crop_average_t_ha": national_avg,
+            "soil": (
+                {
+                    "n_status": soil_rec.n_status,
+                    "p_status": soil_rec.p_status,
+                    "k_status": soil_rec.k_status,
+                    "ph": soil_rec.ph,
+                    "lab_verified": soil_rec.lab_verified,
+                }
+                if soil_rec
+                else {}
+            ),
+            "weather": (
+                {
+                    "data_nature": weather_rec.data_nature,
+                    "temp_c": weather_rec.temp_c,
+                    "humidity_pct": weather_rec.humidity_pct,
+                    "rainfall_mm_24h": weather_rec.rainfall_mm_24h,
+                }
+                if weather_rec
+                else {}
+            ),
+            "weather_alerts": linked_adv.weather_alerts_json if linked_adv else [],
+            "crop_recommendation_top3": (
+                (latest_rec_pred.crop_recommendation_json or {}).get("top_3_crops", [])
+                if latest_rec_pred
+                else []
+            ),
             "shap_top_3": shap_top3,
             "advisory": linked_adv.advisory_json if linked_adv else {},
+            "rag_citations": linked_adv.rag_citations_json if linked_adv else [],
+            "limitations": limitations,
         }
     )
 
